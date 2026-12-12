@@ -1,71 +1,57 @@
 {
   "week": "2026-12-14 ~ 2026-12-20",
-  "generated_at": "2026-12-12T07:05:24+09:00",
+  "generated_at": "2026-12-13T07:07:23+09:00",
   "label": "AI 예측",
   "issues": [
     {
       "rank": 1,
-      "title": "조희대 대법원장 탄핵심판 준비와 여야 대응",
-      "summary": "조희대 대법원장 탄핵소추안 가결 이후 민주당은 소추위원단 구성에 착수했고, 국민의힘은 탄핵에 반대해 현장 의원총회를 예고했다. 이번 주에는 본회의 표결을 둘러싼 공방이 국회의 심판 준비와 국민의힘의 장외 여론전으로 이어질 전망이다.",
+      "title": "조희대 탄핵심판 착수와 국민의힘 현장 의총",
+      "summary": "헌법재판소가 주심을 지정하고 탄핵심판에 착수했다. 민주당은 탄핵 취지가 오해됐다는 입장이고 국민의힘은 탄핵에 반대하고 있어, 국민의힘이 예고한 현장 의원총회를 계기로 여야 공방이 이어질 전망이다.",
       "related_events": [],
       "sources": [
         {
-          "title": "국힘, 내주 '조희대 탄핵 규탄' 현장 의총…의원 해외출장 금지령",
-          "url": "https://www.newsis.com/view/NISX20261211_0003906108"
+          "title": "‘曺 탄핵’ 비판 여론에… 민주 “취지 오해” vs 국힘 “기상천외한 ‘마일리지 탄핵’”",
+          "url": "https://www.segye.com/newsView/20261212505588"
         },
         {
-          "title": "민주당, ‘조희대 탄핵심판’ 소추위원단 구성 착수…“민생·탄핵 두마리 토끼 못잡아” 당내 우려는 여전",
-          "url": "https://www.khan.co.kr/article/202612111755001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+          "title": "주심 지정한 헌재, ‘조희대 탄핵심판’ 본격 착수",
+          "url": "https://www.donga.com/news/Society/article/all/20261211/135187355/2"
+        },
+        {
+          "title": "국힘, 내주 '조희대 탄핵 규탄' 현장 의총…의원 해외출장 금지령",
+          "url": "https://www.newsis.com/view/NISX20261211_0003906108"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "한준호 행안부 장관 후보자 청문보고서 채택 공방",
-      "summary": "민주당은 한준호 후보자의 인사청문보고서 채택을 추진하지만 국민의힘은 반대하고, 조국혁신당과 진보당은 자진 사퇴를 요구했다. 조국혁신당이 한 후보자와 청와대 관계자 사이의 문자도 부적절하다고 지적한 만큼, 보고서 채택 논의에서 후보자의 소명을 둘러싼 공방이 이어질 전망이다.",
+      "title": "한준호 인사청문보고서 채택 추진과 여야 공방",
+      "summary": "민주당은 12/14 행정안전위원회에서 한준호 인사청문보고서 채택을 추진하고, 국민의힘은 지명 철회를 요구하고 있다. 한준호가 잘못된 부분을 바로잡고 추가 소명하겠다고 밝힌 만큼, 보고서 채택 여부와 추가 소명이 쟁점이 될 전망이다.",
       "related_events": [],
       "sources": [
         {
-          "title": "조국혁신당도 \"한준호와 靑관계자 문자, 부적절\"",
-          "url": "https://www.pressian.com/pages/articles/2026121111480207616&ref=rss"
+          "title": "국힘, 한준호·강금실 지명 철회 촉구…\"임명 강행하면 책임은 대통령 몫\"",
+          "url": "https://www.newsis.com/view/NISX20261212_0003906349"
+        },
+        {
+          "title": "한준호, 민주당 의원들에 문자 “심려 끼쳐 송구…잘못된 부분 바로잡고 추가 소명”",
+          "url": "https://www.segye.com/newsView/20261212503054"
         },
         {
           "title": "與, 14일 행안위서 한준호 인사청문 보고서 채택 추진…국힘 반대에 진통 예고",
           "url": "https://www.newsis.com/view/NISX20261211_0003906054"
-        },
-        {
-          "title": "혁신당·진보당 ‘한준호 자진사퇴’ 공식 촉구…민주당은 14일 청문보고서 채택할듯",
-          "url": "https://www.khan.co.kr/article/202612111612001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "홍익표 통일부 장관 후보자 인사청문회",
-      "summary": "외교통일위원회가 홍익표 통일부 장관 후보자의 인사청문회를 연다. 북한 외무성이 한미 핵협의그룹 성명의 비핵화 기조에 반발한 가운데, 후보자의 비핵화와 남북 대화에 대한 입장이 질의 쟁점이 될 수 있다.",
-      "related_events": [
-        "2026-12-14 외교통일위원회"
-      ],
-      "sources": [
-        {
-          "title": "북 외무성도 한·미 NCG 성명에 “비핵화는 우리의 적” 반발…G20 앞두고 핵보유국 고수 의지",
-          "url": "https://www.khan.co.kr/article/202612111716001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
-        },
-        {
-          "title": "국회, 10~14일 외교·통일·국정원장 인사청문회",
-          "url": "http://www.tongilnews.com/news/articleView.html?idxno=218489"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "G20 정상회의 계기 한미 정상회담 성사 여부",
-      "summary": "이 대통령은 12/13~12/19 미국 G20 정상회의 참석과 페루 순방에 나서며, G20을 계기로 트럼프와 양자 정상회담을 추진한다. 회담 개최가 확정됐다는 보도는 없어, 정상회의 기간 중 성사 여부가 외교 현안으로 주목받을 전망이다.",
+      "title": "G20 계기 한미 정상회담 추진과 전작권 협의",
+      "summary": "이재명 대통령이 G20을 계기로 트럼프와 양자 정상회담을 추진하고 있다. 미국 국방차관보의 비공개 방한을 두고 전시작전통제권 전환 조율 관측이 나온 만큼, 회담 성사 여부와 전작권 협의 진전 여부가 주목될 전망이다.",
       "related_events": [],
       "sources": [
         {
-          "title": "李, 13~19일 美 G20회의 참석-페루 순방",
-          "url": "https://www.donga.com/news/Politics/article/all/20261211/135180975/2"
+          "title": "美국방차관보 비공개 방한… 전작권 전환 막판 조율 관측",
+          "url": "https://www.newscj.com/news/articleView.html?idxno=3456954"
         },
         {
           "title": "이 대통령, G20 무대서 트럼프와 양자 정상회담 추진",
@@ -74,18 +60,6 @@
         {
           "title": "李대통령 13~15일 G20 참석차 방미",
           "url": "https://www.chosun.com/politics/politics_general/2026/12/11/US2RFGL32VFETJXT5DRIK7IWUE/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "여당 입당 거주지 증빙 강화 당규 개정 논의",
-      "summary": "여당이 입당 시 거주지 증빙 절차를 강화하는 당규 개정안을 당무위원회에 상정할 예정이다. 당무위 논의에서 증빙 요건을 어떻게 바꿀지가 쟁점이 될 전망이다.",
-      "related_events": [],
-      "sources": [
-        {
-          "title": "與, 입당 시 거주지 증빙 절차 강화 추진…당규 개정안 14일 당무위 상정",
-          "url": "https://www.newsis.com/view/NISX20261211_0003905243"
         }
       ]
     }
