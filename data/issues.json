@@ -1,65 +1,83 @@
 {
   "week": "2026-12-14 ~ 2026-12-20",
-  "generated_at": "2026-12-13T07:07:23+09:00",
+  "generated_at": "2026-12-14T07:01:04+09:00",
   "label": "AI 예측",
   "issues": [
     {
       "rank": 1,
-      "title": "조희대 탄핵심판 착수와 국민의힘 현장 의총",
-      "summary": "헌법재판소가 주심을 지정하고 탄핵심판에 착수했다. 민주당은 탄핵 취지가 오해됐다는 입장이고 국민의힘은 탄핵에 반대하고 있어, 국민의힘이 예고한 현장 의원총회를 계기로 여야 공방이 이어질 전망이다.",
+      "title": "조희대 탄핵심판 대응과 여야 여론전",
+      "summary": "범여권은 탄핵심판에 대응할 소추단 구성을 추진하고, 국민의힘은 헌재에 신속한 기각을 요구하며 탄핵 반대 서명운동에 돌입했다. 이번 주에는 소추단 구성과 서명운동을 중심으로 여야의 공방이 이어질 전망이다.",
       "related_events": [],
       "sources": [
         {
-          "title": "‘曺 탄핵’ 비판 여론에… 민주 “취지 오해” vs 국힘 “기상천외한 ‘마일리지 탄핵’”",
-          "url": "https://www.segye.com/newsView/20261212505588"
+          "title": "범여 소추단 구성 추진… “탄핵 않는건 책무 방기” [대법원장 탄핵소추 후폭풍]",
+          "url": "https://www.segye.com/newsView/20261213508379"
         },
         {
-          "title": "주심 지정한 헌재, ‘조희대 탄핵심판’ 본격 착수",
-          "url": "https://www.donga.com/news/Society/article/all/20261211/135187355/2"
+          "title": "與野 '조희대 탄핵' 여론전 가열…\"탄핵 안 하면 책임 방기\" \"헌재가 광기 막아야\"",
+          "url": "https://www.newsis.com/view/NISX20261213_0003906925"
         },
         {
-          "title": "국힘, 내주 '조희대 탄핵 규탄' 현장 의총…의원 해외출장 금지령",
-          "url": "https://www.newsis.com/view/NISX20261211_0003906108"
+          "title": "국민의힘 ‘조희대 탄핵 반대’ 범국민 서명운동 돌입… 대국민 여론전 강화",
+          "url": "https://www.newscj.com/news/articleView.html?idxno=3457119"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "한준호 인사청문보고서 채택 추진과 여야 공방",
-      "summary": "민주당은 12/14 행정안전위원회에서 한준호 인사청문보고서 채택을 추진하고, 국민의힘은 지명 철회를 요구하고 있다. 한준호가 잘못된 부분을 바로잡고 추가 소명하겠다고 밝힌 만큼, 보고서 채택 여부와 추가 소명이 쟁점이 될 전망이다.",
+      "title": "한준호 청문보고서 채택·임명 여부",
+      "summary": "더불어민주당이 12/14 청문보고서 채택을 추진할 가능성이 보도됐지만, 정점식은 채택에 협조하지 않겠다고 밝혔다. 청와대가 청문회 당시 문자 상대가 청와대 관계자가 아니라고 밝혔고 한준호가 사과한 가운데, 보고서 채택과 임명 여부가 쟁점이 될 전망이다.",
       "related_events": [],
       "sources": [
         {
-          "title": "국힘, 한준호·강금실 지명 철회 촉구…\"임명 강행하면 책임은 대통령 몫\"",
-          "url": "https://www.newsis.com/view/NISX20261212_0003906349"
+          "title": "[속보] 한준호 3일전 ‘문자, 청와대 맞죠’에 “네” 靑 부인하자 “사과”",
+          "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339111"
         },
         {
-          "title": "한준호, 민주당 의원들에 문자 “심려 끼쳐 송구…잘못된 부분 바로잡고 추가 소명”",
-          "url": "https://www.segye.com/newsView/20261212503054"
+          "title": "정점식 “한준호 청문보고서 채택에 일절 협조 않을 것”",
+          "url": "https://www.newscj.com/news/articleView.html?idxno=3457105"
         },
         {
-          "title": "與, 14일 행안위서 한준호 인사청문 보고서 채택 추진…국힘 반대에 진통 예고",
-          "url": "https://www.newsis.com/view/NISX20261211_0003906054"
+          "title": "혁신당·진보당 ‘한준호 자진사퇴’ 공식 촉구…민주당은 14일 청문보고서 채택할듯",
+          "url": "https://www.khan.co.kr/article/202612111612001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "G20 계기 한미 정상회담 추진과 전작권 협의",
-      "summary": "이재명 대통령이 G20을 계기로 트럼프와 양자 정상회담을 추진하고 있다. 미국 국방차관보의 비공개 방한을 두고 전시작전통제권 전환 조율 관측이 나온 만큼, 회담 성사 여부와 전작권 협의 진전 여부가 주목될 전망이다.",
+      "title": "G20 한미 정상회담 성사와 안보 후속협의",
+      "summary": "이재명 대통령이 G20 참석차 출국한 가운데 한미 정상회담 성사 여부가 주목된다. 회담이 열릴 경우 핵추진잠수함과 전시작전통제권 전환에 관한 후속협의에 진전이 있을지가 관심사가 될 전망이다.",
       "related_events": [],
       "sources": [
         {
-          "title": "美국방차관보 비공개 방한… 전작권 전환 막판 조율 관측",
-          "url": "https://www.newscj.com/news/articleView.html?idxno=3456954"
+          "title": "핵잠 논의·전작권 전환… 한반도 안보 후속협의 돌파구 찾나 [G20 정상회의]",
+          "url": "https://www.segye.com/newsView/20261213508318"
         },
         {
-          "title": "이 대통령, G20 무대서 트럼프와 양자 정상회담 추진",
-          "url": "https://www.khan.co.kr/article/202612102109005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+          "title": "이 대통령, G20 참석차 미국·페루 순방길…트럼프와 정상회담 열릴까?",
+          "url": "https://www.khan.co.kr/article/202612131710001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
         },
         {
           "title": "李대통령 13~15일 G20 참석차 방미",
           "url": "https://www.chosun.com/politics/politics_general/2026/12/11/US2RFGL32VFETJXT5DRIK7IWUE/"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "홍익표 인사청문회와 대북정책 검증",
+      "summary": "홍익표는 대북 확성기 재개가 바람직하지 않다고 밝혔고, 9·19 군사합의의 선제 복원을 검토할 필요가 있다는 입장을 내놨다. 12/14 인사청문회에서는 이들 구상의 근거와 추진 조건이 쟁점이 될 전망이다.",
+      "related_events": [
+        "2026-12-14 외교통일위원회"
+      ],
+      "sources": [
+        {
+          "title": "홍익표 “대북 확성기 재개 바람직 안 해”",
+          "url": "https://www.segye.com/newsView/20261213508285"
+        },
+        {
+          "title": "홍익표 \"9·19 군사합의 선제복원 검토 필요…비전향장기수 송환 추진 필요\"",
+          "url": "https://www.newsis.com/view/NISX20261213_0003906939"
         }
       ]
     }
