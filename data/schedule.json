@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T09:01:23+09:00",
+  "updated_at": "2026-12-14T09:11:14+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -15726,6 +15726,30 @@
       "origin": "자동"
     },
     {
+      "id": "b794d9a04a4bcf8e",
+      "date": "2026-12-14",
+      "start_time": "09:00",
+      "end_time": "",
+      "time_text": "09:00",
+      "type": "국회의장",
+      "subtype": "",
+      "title": "의장님 주재 기관장 업무보고",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회접견실",
+      "host": "",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T09:11:14+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "bf2f3fc8d8feb01b",
       "date": "2026-12-14",
       "start_time": "10:00",
@@ -16019,6 +16043,30 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-10T14:11:06+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "e70a60a62ca86f7c",
+      "date": "2026-12-14",
+      "start_time": "15:00",
+      "end_time": "",
+      "time_text": "15:00",
+      "type": "국회의장",
+      "subtype": "",
+      "title": "제헌국회전시관 전시 개막식 축사",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "제헌국회전시관",
+      "host": "",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T09:11:14+09:00",
       "origin": "자동"
     },
     {
