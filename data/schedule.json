@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T17:14:11+09:00",
+  "updated_at": "2026-12-14T17:41:03+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -16502,6 +16502,30 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-10T10:11:02+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "34bbd5f6d8cf1554",
+      "date": "2026-12-15",
+      "start_time": "10:30",
+      "end_time": "",
+      "time_text": "10:30",
+      "type": "국회의장",
+      "subtype": "",
+      "title": "기부나눔 3개단체 초청 기부금 전달식 환영사",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의장집무실",
+      "host": "",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T17:41:03+09:00",
       "origin": "자동"
     },
     {
