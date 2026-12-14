@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T10:11:23+09:00",
+  "updated_at": "2026-12-14T11:01:19+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -15750,6 +15750,60 @@
       "origin": "자동"
     },
     {
+      "id": "6848ba2996206ea6",
+      "date": "2026-12-14",
+      "start_time": "09:00",
+      "end_time": "",
+      "time_text": "09:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "최고위원회의",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 228호",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표",
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T11:01:19+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "25dfa3fa594e663e",
+      "date": "2026-12-14",
+      "start_time": "09:30",
+      "end_time": "",
+      "time_text": "09:30",
+      "type": "정당 주요일정",
+      "subtype": "더불어민주당",
+      "title": "제48차 최고위원회의",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 당대표회의실",
+      "host": "더불어민주당",
+      "attendees": [
+        "당대표",
+        "원내대표"
+      ],
+      "url": "https://theminjoo.kr/main/sub/news/schedule.php",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T11:01:19+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "bf2f3fc8d8feb01b",
       "date": "2026-12-14",
       "start_time": "10:00",
@@ -15801,6 +15855,32 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-14T08:01:30+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "56887ee6f9cd3ae5",
+      "date": "2026-12-14",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "외교통일위원회 전체회의 - 홍익표 통일부 장관 후보자 인사청문회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 401호",
+      "host": "국민의힘",
+      "attendees": [
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T11:01:19+09:00",
       "origin": "자동"
     },
     {
@@ -15955,6 +16035,32 @@
       "origin": "자동"
     },
     {
+      "id": "ff4c9ff387f18d43",
+      "date": "2026-12-14",
+      "start_time": "12:55",
+      "end_time": "",
+      "time_text": "12:55",
+      "type": "정당 주요일정",
+      "subtype": "더불어민주당",
+      "title": "김부겸 전 국무총리 모친상 빈소 조문",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "서울아산병원 장례식장 30호실(서울 송파구 올림픽로43길 88)",
+      "host": "더불어민주당",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "https://theminjoo.kr/main/sub/news/schedule.php",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T11:01:19+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "889dd730b2adce68",
       "date": "2026-12-14",
       "start_time": "13:30",
@@ -15984,6 +16090,32 @@
       "changes": [],
       "changed_at": "",
       "added_at": "",
+      "origin": "자동"
+    },
+    {
+      "id": "c7927f5b395e969b",
+      "date": "2026-12-14",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "정당 주요일정",
+      "subtype": "더불어민주당",
+      "title": "국민소통위원회 발대식",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 당대표회의실",
+      "host": "더불어민주당",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "https://theminjoo.kr/main/sub/news/schedule.php",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T11:01:19+09:00",
       "origin": "자동"
     },
     {
@@ -16119,6 +16251,33 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-10T11:01:20+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "cdcbff0e4d6a4da5",
+      "date": "2026-12-14",
+      "start_time": "15:00",
+      "end_time": "",
+      "time_text": "15:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "의원총회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 예결위회의장",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표",
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T11:01:19+09:00",
       "origin": "자동"
     },
     {
