@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T00:11:06+09:00",
+  "updated_at": "2026-12-15T01:31:17+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -858,7 +858,7 @@
       "url": "",
       "attachments": [],
       "related_committees": [
-        "행정안전위원회",
+        "법제사법위원회",
         "특별위원회"
       ],
       "status": "예정",
@@ -5993,7 +5993,7 @@
       "url": "",
       "attachments": [],
       "related_committees": [
-        "행정안전위원회",
+        "법제사법위원회",
         "특별위원회"
       ],
       "status": "예정",
@@ -6452,7 +6452,7 @@
       "url": "",
       "attachments": [],
       "related_committees": [
-        "행정안전위원회",
+        "법제사법위원회",
         "특별위원회"
       ],
       "status": "예정",
@@ -7737,7 +7737,7 @@
       "url": "",
       "attachments": [],
       "related_committees": [
-        "행정안전위원회",
+        "법제사법위원회",
         "특별위원회"
       ],
       "status": "예정",
@@ -9240,7 +9240,7 @@
       "url": "",
       "attachments": [],
       "related_committees": [
-        "행정안전위원회",
+        "법제사법위원회",
         "특별위원회"
       ],
       "status": "예정",
@@ -10836,7 +10836,7 @@
       "url": "",
       "attachments": [],
       "related_committees": [
-        "행정안전위원회",
+        "법제사법위원회",
         "특별위원회"
       ],
       "status": "예정",
@@ -12083,6 +12083,7 @@
         "국토교통위원회",
         "법제사법위원회",
         "특별위원회",
+        "행정안전위원회",
         "외교통일위원회",
         "국회운영위원회",
         "정보위원회",
@@ -13180,6 +13181,7 @@
       "attachments": [],
       "related_committees": [
         "행정안전위원회",
+        "법제사법위원회",
         "특별위원회"
       ],
       "status": "예정",
