@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T19:01:27+09:00",
+  "updated_at": "2026-12-14T19:14:08+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -16845,9 +16845,16 @@
       "related_committees": [
         "농림축산식품해양수산위원회"
       ],
-      "status": "예정",
-      "changes": [],
-      "changed_at": "",
+      "status": "취소",
+      "changes": [
+        {
+          "field": "status",
+          "before": "예정",
+          "after": "취소",
+          "at": "2026-12-14T19:14:08+09:00"
+        }
+      ],
+      "changed_at": "2026-12-14T19:14:08+09:00",
       "added_at": "2026-12-14T10:11:23+09:00",
       "origin": "자동"
     },
