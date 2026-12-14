@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T09:11:14+09:00",
+  "updated_at": "2026-12-14T10:11:23+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -16046,6 +16046,34 @@
       "origin": "자동"
     },
     {
+      "id": "6392aeb3d7cdf873",
+      "date": "2026-12-14",
+      "start_time": "14:30",
+      "end_time": "17:00",
+      "time_text": "14:30~17:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "AI·미디어 소양 교육 정책연구 및 법안 제정 국회 공청회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제9간담회의실(212호)",
+      "host": "김문수 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261214&endDate=20261214&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797210061478.jpg"
+      ],
+      "related_committees": [
+        "교육위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T10:11:23+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "e70a60a62ca86f7c",
       "date": "2026-12-14",
       "start_time": "15:00",
@@ -16120,6 +16148,34 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-08T21:52:38+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "cea6e113ac457963",
+      "date": "2026-12-14",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "time_text": "19:00~21:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "서울의 밤: 그날의 기록, 우리가 지킨 민주주의",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제1소회의실",
+      "host": "민병덕 의원실, (사)5.18 서울기념사업회, 더불어민주당보좌진협의회, 국회민주보좌진총연합회 등",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261214&endDate=20261214&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797207513751.jpg"
+      ],
+      "related_committees": [
+        "정무위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T10:11:23+09:00",
       "origin": "자동"
     },
     {
@@ -16220,7 +16276,7 @@
       "attendees": [],
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
       "attachments": [
-        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1796949463610.jpg"
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797206771916.jpg"
       ],
       "related_committees": [
         "정무위원회"
@@ -16529,6 +16585,34 @@
       "origin": "자동"
     },
     {
+      "id": "0f48a70d8d5e1b7e",
+      "date": "2026-12-15",
+      "start_time": "15:30",
+      "end_time": "",
+      "time_text": "15:30",
+      "type": "세미나",
+      "subtype": "",
+      "title": "조희대 대법원장 부당탄핵·보복탄핵 대국민 보고대회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "기타 : 국회 본관 245호",
+      "host": "조승환 의원실, 여의도연구원, 국민의힘 정책위원회",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797207757273.jpg"
+      ],
+      "related_committees": [
+        "농림축산식품해양수산위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T10:11:23+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "17b4751f882964eb",
       "date": "2026-12-16",
       "start_time": "08:00",
@@ -16573,7 +16657,7 @@
       "attendees": [],
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261216&endDate=20261216&searchGubun=search",
       "attachments": [
-        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1796862897710.jpg"
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797209971262.jpg"
       ],
       "related_committees": [
         "과학기술정보방송통신위원회",
@@ -16857,6 +16941,36 @@
       "changes": [],
       "changed_at": "",
       "added_at": "",
+      "origin": "자동"
+    },
+    {
+      "id": "d7a4333319387f0f",
+      "date": "2026-12-16",
+      "start_time": "15:00",
+      "end_time": "",
+      "time_text": "15:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "씨앗의 권리를 농민에게",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 신관 제3세미나실",
+      "host": "신장식·송옥주·이개호·이재관·전종덕 의원실, 전국여성농민총연합, 언니네텃밭, 충청남도",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261216&endDate=20261216&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797209713197.jpg"
+      ],
+      "related_committees": [
+        "농림축산식품해양수산위원회",
+        "보건복지위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T10:11:23+09:00",
       "origin": "자동"
     },
     {
@@ -17148,7 +17262,7 @@
       "attendees": [],
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261217&endDate=20261217&searchGubun=search",
       "attachments": [
-        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1796890370073.jpg"
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797208005654.jpg"
       ],
       "related_committees": [
         "보건복지위원회",
@@ -17188,6 +17302,68 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-08T11:08:32+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "cd320e36794d9e24",
+      "date": "2026-12-17",
+      "start_time": "16:00",
+      "end_time": "",
+      "time_text": "16:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "정보통신 특별위원회 2차회의(비공개)",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "기타 : 국회의원회관",
+      "host": "이주희·한준호·김현·김우영·이훈기 의원실, 신현영 대변인(前 국회의원)",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261217&endDate=20261217&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797209565600.jpg"
+      ],
+      "related_committees": [
+        "과학기술정보방송통신위원회",
+        "국회운영위원회",
+        "성평등가족위원회",
+        "예산결산특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T10:11:23+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "0780e076ff056dfe",
+      "date": "2026-12-18",
+      "start_time": "10:00",
+      "end_time": "12:00",
+      "time_text": "10:00~12:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "지역균형발전과 철도의 역할",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 신관 제2세미나실",
+      "host": "복기왕·이광재·김태년 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261218&endDate=20261218&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797208100830.png"
+      ],
+      "related_committees": [
+        "국토교통위원회",
+        "재정경제기획위원회",
+        "예산결산특별위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T10:11:23+09:00",
       "origin": "자동"
     },
     {
@@ -17351,6 +17527,37 @@
       "changes": [],
       "changed_at": "",
       "added_at": "",
+      "origin": "자동"
+    },
+    {
+      "id": "5c854db8aaf9206b",
+      "date": "2026-12-21",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "time_text": "14:00~16:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "AI시대, 대학을 중심으로 한 지역주도 성장과 UBRC의 역할",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제4간담회의실(204호)",
+      "host": "윤후덕·백승아·허영 의원실 등",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261221&endDate=20261221&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797207882222.jpg"
+      ],
+      "related_committees": [
+        "재정경제기획위원회",
+        "교육위원회",
+        "국토교통위원회",
+        "예산결산특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T10:11:23+09:00",
       "origin": "자동"
     },
     {
@@ -17638,6 +17845,35 @@
       "changes": [],
       "changed_at": "",
       "added_at": "",
+      "origin": "자동"
+    },
+    {
+      "id": "8ab933155ba9c655",
+      "date": "2026-12-24",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "왜? 미국인가",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제4간담회의실(204호)",
+      "host": "김건 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261224&endDate=20261224&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797209885203.jpg"
+      ],
+      "related_committees": [
+        "외교통일위원회",
+        "성평등가족위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T10:11:23+09:00",
       "origin": "자동"
     },
     {
