@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T08:01:12+09:00",
+  "updated_at": "2026-12-15T09:11:09+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -14832,6 +14832,36 @@
       "origin": "자동"
     },
     {
+      "id": "1affbe7c5a72bc18",
+      "date": "2026-12-15",
+      "start_time": "10:00",
+      "end_time": "12:00",
+      "time_text": "10:00~12:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "통합돌봄의 완성, 지역의 노인복지관에서 시작된다!",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제1소회의실",
+      "host": "백선희·남인순 의원실, 한국노인종합복지관협회, 한국노인복지학회",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797292384230.jpg"
+      ],
+      "related_committees": [
+        "보건복지위원회",
+        "예산결산특별위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T09:11:09+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "34bbd5f6d8cf1554",
       "date": "2026-12-15",
       "start_time": "10:30",
@@ -15186,6 +15216,34 @@
       "origin": "자동"
     },
     {
+      "id": "2ee73f31f80376eb",
+      "date": "2026-12-16",
+      "start_time": "08:00",
+      "end_time": "",
+      "time_text": "08:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "AI 캐릭터챗, 청소년에게 안전한 대화를 어떻게 보장할 것인가",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제9간담회의실(212호)",
+      "host": "김선민 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261216&endDate=20261216&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797292536122.jpg"
+      ],
+      "related_committees": [
+        "과학기술정보방송통신위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T09:11:09+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "17b4751f882964eb",
       "date": "2026-12-16",
       "start_time": "08:00",
@@ -15218,6 +15276,62 @@
       ],
       "changed_at": "2026-12-14T17:14:11+09:00",
       "added_at": "2026-12-10T11:11:07+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "8e0ecbd74ce15e81",
+      "date": "2026-12-16",
+      "start_time": "08:40",
+      "end_time": "11:30",
+      "time_text": "08:40~11:30",
+      "type": "세미나",
+      "subtype": "",
+      "title": "탄소중립도시를 위한 에너지 인프라 건설 확대전략 정책 토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제1간담회의실(201호)",
+      "host": "복기왕 의원실, 국회정책토론회",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261216&endDate=20261216&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797290751410.jpg"
+      ],
+      "related_committees": [
+        "국토교통위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T09:11:09+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "fdbe3ecddc7759f2",
+      "date": "2026-12-16",
+      "start_time": "09:00",
+      "end_time": "",
+      "time_text": "09:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "조희대 대법원장 부당탄핵·보복탄핵 대국민 보고대회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "기타 : 국회 본관 245호",
+      "host": "조승환 의원실,여의도 연구원, 국민의힘 정책위원회",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261216&endDate=20261216&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797290424877.jpg"
+      ],
+      "related_committees": [
+        "농림축산식품해양수산위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T09:11:09+09:00",
       "origin": "자동"
     },
     {
@@ -15270,7 +15384,7 @@
       "attendees": [],
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261216&endDate=20261216&searchGubun=search",
       "attachments": [
-        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797210938687.jpg"
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797292839640.jpg"
       ],
       "related_committees": [
         "기후에너지환경노동위원회",
@@ -15671,6 +15785,41 @@
       "origin": "자동"
     },
     {
+      "id": "08c8bbd5be9a7c66",
+      "date": "2026-12-17",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "3대 메가 AI 데이터센터 경제적 효과와 균형성장 앵커 전략 토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제10간담회의실(217호)",
+      "host": "황정아·이광재·송기헌·장철민·김태년·소병훈·김원이·김의겸·박균택·허성무 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261217&endDate=20261217&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797291498151.jpg"
+      ],
+      "related_committees": [
+        "과학기술정보방송통신위원회",
+        "특별위원회",
+        "재정경제기획위원회",
+        "예산결산특별위원회",
+        "산업통상자원중소벤처기업위원회",
+        "보건복지위원회",
+        "법제사법위원회",
+        "국회운영위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T09:11:09+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "92f56ffd216d0ffc",
       "date": "2026-12-17",
       "start_time": "10:00",
@@ -15767,6 +15916,35 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-07T18:04:04+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "15fe7e6140e9fdfb",
+      "date": "2026-12-17",
+      "start_time": "13:30",
+      "end_time": "16:00",
+      "time_text": "13:30~16:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "로컬의 미래를 디자인하다2: 지역 활성화를 위한 새로운 연결과 전환",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2소회의실",
+      "host": "김승수 의원실, (사)한국여교수총연합회",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261217&endDate=20261217&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797292738129.jpg"
+      ],
+      "related_committees": [
+        "국회운영위원회",
+        "문화체육관광위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T09:11:09+09:00",
       "origin": "자동"
     },
     {
@@ -15977,6 +16155,74 @@
       "origin": "자동"
     },
     {
+      "id": "ca7cea9fea4612e3",
+      "date": "2026-12-18",
+      "start_time": "10:00",
+      "end_time": "15:00",
+      "time_text": "10:00~15:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "고려인 역사 국제포럼 라운드 테이블",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제8간담회의실(211호)",
+      "host": "우원식 의원실, 대한고려인협회, 유네스코 국제기록유산센터, 홍범도장군기념사업회",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261218&endDate=20261218&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797291283429.jpg"
+      ],
+      "related_committees": [
+        "외교통일위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T09:11:09+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "ca0fc6f2ccf159b4",
+      "date": "2026-12-18",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "접경지역 내일포럼 2026 연구용역 발표회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제10간담회의실(217호)",
+      "host": "박정·이양수·이기헌·윤후덕·유동수·김성원·배준영·허영·김영환·김성회·정동영·정성호·김병주·김주영·위성락 의원실 등",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261218&endDate=20261218&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797291842036.jpg"
+      ],
+      "related_committees": [
+        "기후에너지환경노동위원회",
+        "농림축산식품해양수산위원회",
+        "정보위원회",
+        "외교통일위원회",
+        "예산결산특별위원회",
+        "재정경제기획위원회",
+        "정무위원회",
+        "산업통상자원중소벤처기업위원회",
+        "국토교통위원회",
+        "국방위원회",
+        "국회운영위원회",
+        "특별위원회",
+        "과학기술정보방송통신위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T09:11:09+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "0780e076ff056dfe",
       "date": "2026-12-18",
       "start_time": "10:00",
@@ -16168,6 +16414,46 @@
       "changes": [],
       "changed_at": "",
       "added_at": "",
+      "origin": "자동"
+    },
+    {
+      "id": "aca5d59d52959768",
+      "date": "2026-12-21",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "청년 주거·창업·생활동간을 위한 원도심 토지은행 사업 정책토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제6간담회의실(209호)",
+      "host": "이건태·김태년·이학영·김승원·김현·문진석·이수진·김윤·노종면·박선원·박지혜·이건태·이훈기·한민수 의원실 등",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261221&endDate=20261221&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797293014572.jpg"
+      ],
+      "related_committees": [
+        "기후에너지환경노동위원회",
+        "예산결산특별위원회",
+        "재정경제기획위원회",
+        "특별위원회",
+        "산업통상자원중소벤처기업위원회",
+        "과학기술정보방송통신위원회",
+        "보건복지위원회",
+        "성평등가족위원회",
+        "국회운영위원회",
+        "문화체육관광위원회",
+        "국방위원회",
+        "정보위원회",
+        "정무위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T09:11:09+09:00",
       "origin": "자동"
     },
     {
@@ -16515,6 +16801,35 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-14T10:11:23+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "ada9449a6130abed",
+      "date": "2026-12-24",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "미래차 후방산업의 대전환, 기술과 제도의 길을 찾다",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제1소회의실",
+      "host": "황운하·장종태 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261224&endDate=20261224&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797292101621.jpg"
+      ],
+      "related_committees": [
+        "국토교통위원회",
+        "국회운영위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T09:11:09+09:00",
       "origin": "자동"
     },
     {
