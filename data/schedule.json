@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T18:31:16+09:00",
+  "updated_at": "2026-12-15T19:59:35+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -14369,6 +14369,36 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-10T14:11:06+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "f89bb2bc82c36dd9",
+      "date": "2026-12-14",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "time_text": "14:00~16:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "지역문제해결 플랫폼으로서 지역재단 활성화",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제3간담회의실(203호)",
+      "host": "차규근·이광희 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261214&endDate=20261214&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797295944010.png"
+      ],
+      "related_committees": [
+        "산업통상자원중소벤처기업위원회",
+        "성평등가족위원회",
+        "행정안전위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T19:59:35+09:00",
       "origin": "자동"
     },
     {
