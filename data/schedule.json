@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T09:11:09+09:00",
+  "updated_at": "2026-12-15T10:11:09+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -14914,6 +14914,34 @@
       "origin": "자동"
     },
     {
+      "id": "10ab36a1d732efb6",
+      "date": "2026-12-15",
+      "start_time": "13:30",
+      "end_time": "16:00",
+      "time_text": "13:30~16:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "새로운 사회계약: 국가가 책임지는 평생직업교육",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제1간담회의실(201호)",
+      "host": "김희정 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797293426665.jpg"
+      ],
+      "related_committees": [
+        "교육위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T10:11:09+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "4bcc6fccf48afd5a",
       "date": "2026-12-15",
       "start_time": "14:00",
@@ -16587,6 +16615,37 @@
       "changes": [],
       "changed_at": "",
       "added_at": "",
+      "origin": "자동"
+    },
+    {
+      "id": "3dd98fb676d08965",
+      "date": "2026-12-22",
+      "start_time": "10:00",
+      "end_time": "12:00",
+      "time_text": "10:00~12:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "전이성 유방암 미충족 수요 극복을 위한 정책토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제10간담회의실(217호)",
+      "host": "이수진·남인순·김교흥 의원실, 한국유방암환우총연합회, 대한항암요법연구회",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261222&endDate=20261222&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797293351661.jpg"
+      ],
+      "related_committees": [
+        "보건복지위원회",
+        "성평등가족위원회",
+        "특별위원회",
+        "예산결산특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T10:11:09+09:00",
       "origin": "자동"
     },
     {
