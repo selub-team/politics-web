@@ -1,35 +1,6 @@
 {
-  "updated_at": "2026-12-15T23:54:36+09:00",
-  "failed_sources": [
-    {
-      "type": "본회의",
-      "last_success": "2026-12-15T23:34:02+09:00"
-    },
-    {
-      "type": "위원회",
-      "last_success": "2026-12-15T23:34:02+09:00"
-    },
-    {
-      "type": "국회의장",
-      "last_success": "2026-12-15T23:34:02+09:00"
-    },
-    {
-      "type": "국회부의장",
-      "last_success": "2026-12-15T23:34:02+09:00"
-    },
-    {
-      "type": "정당 주요일정",
-      "last_success": "2026-12-15T23:34:02+09:00"
-    },
-    {
-      "type": "기자회견",
-      "last_success": "2026-12-15T23:34:02+09:00"
-    },
-    {
-      "type": "세미나",
-      "last_success": "2026-12-15T23:34:02+09:00"
-    }
-  ],
+  "updated_at": "2026-12-16T00:08:23+09:00",
+  "failed_sources": [],
   "events": [
     {
       "id": "fa3c988dbfffb2c5",
@@ -14559,6 +14530,561 @@
       "changes": [],
       "changed_at": "",
       "added_at": "",
+      "origin": "자동"
+    },
+    {
+      "id": "1f43322238d82b75",
+      "date": "2026-12-15",
+      "start_time": "08:00",
+      "end_time": "",
+      "time_text": "08:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "경제는 민주당 제64강 : AI 해킹의 시대",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제1소회의실",
+      "host": "김태년 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1796951205093.png"
+      ],
+      "related_committees": [
+        "재정경제기획위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-11T11:11:08+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "e097fbc4b854e72c",
+      "date": "2026-12-15",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "(실종 골든타임 사수를 위한)긴급구조 위치 측위 체계 혁신 토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제8간담회의실(211호)",
+      "host": "권영진 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1796728800223.jpg"
+      ],
+      "related_committees": [
+        "행정안전위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-08T21:52:38+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "2f5b435488803495",
+      "date": "2026-12-15",
+      "start_time": "10:00",
+      "end_time": "12:00",
+      "time_text": "10:00~12:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "AI 금융시대, 디지털뱅크로의 전환을 논하다",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2소회의실",
+      "host": "유동수 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797206771916.jpg"
+      ],
+      "related_committees": [
+        "정무위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-11T10:11:09+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "dbe5728c57bbf205",
+      "date": "2026-12-15",
+      "start_time": "10:00",
+      "end_time": "11:30",
+      "time_text": "10:00~11:30",
+      "type": "세미나",
+      "subtype": "",
+      "title": "AI 시대, 내 얼굴과 목소리가 도둑맞고 있다",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제7간담회의실(210호)",
+      "host": "허성무·송재봉 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1796726864090.jpg"
+      ],
+      "related_committees": [
+        "산업통상자원중소벤처기업위원회",
+        "예산결산특별위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-08T20:47:15+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "aef84da5f728a5d6",
+      "date": "2026-12-15",
+      "start_time": "10:00",
+      "end_time": "12:00",
+      "time_text": "10:00~12:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "사업장 대기 정보 통합플랫폼 안정적 구축·운영을 위한 국회 간담회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제6간담회의실(209호)",
+      "host": "이용우 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1796864308803.jpg"
+      ],
+      "related_committees": [
+        "기후에너지환경노동위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-10T10:11:02+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "1affbe7c5a72bc18",
+      "date": "2026-12-15",
+      "start_time": "10:00",
+      "end_time": "12:00",
+      "time_text": "10:00~12:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "통합돌봄의 완성, 지역의 노인복지관에서 시작된다!",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제1소회의실",
+      "host": "백선희·남인순 의원실, 한국노인종합복지관협회, 한국노인복지학회",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797292384230.jpg"
+      ],
+      "related_committees": [
+        "보건복지위원회",
+        "예산결산특별위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T09:11:09+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "34bbd5f6d8cf1554",
+      "date": "2026-12-15",
+      "start_time": "10:30",
+      "end_time": "",
+      "time_text": "10:30",
+      "type": "국회의장",
+      "subtype": "",
+      "title": "기부나눔 3개단체 초청 기부금 전달식 환영사",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의장집무실",
+      "host": "",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T17:41:03+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "670788fc4bf1f812",
+      "date": "2026-12-15",
+      "start_time": "10:30",
+      "end_time": "",
+      "time_text": "10:30",
+      "type": "세미나",
+      "subtype": "",
+      "title": "겨울 수급채소 가격 안정을 위한 정책토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제10간담회의실(217호)",
+      "host": "신장식 의원실, 조국혁신당 농축산위원회",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1796869454097.jpg"
+      ],
+      "related_committees": [
+        "농림축산식품해양수산위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-10T12:11:01+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "10ab36a1d732efb6",
+      "date": "2026-12-15",
+      "start_time": "13:30",
+      "end_time": "16:00",
+      "time_text": "13:30~16:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "새로운 사회계약: 국가가 책임지는 평생직업교육",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제1간담회의실(201호)",
+      "host": "김희정 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797293426665.jpg"
+      ],
+      "related_committees": [
+        "교육위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T10:11:09+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "4bcc6fccf48afd5a",
+      "date": "2026-12-15",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "AI 전환 시대, 시민의 권리와 공정한 전환: 인공지능기본법과 노동·조세재정 정책의 과제 모색 토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2간담회의실(202호)",
+      "host": "송재봉 의원실, 국회 시민청치포럼, 인공지능 책임성과 공공성 강화를 위한 시민사회 공동행동",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1796949671148.png"
+      ],
+      "related_committees": [
+        "산업통상자원중소벤처기업위원회",
+        "예산결산특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-11T10:11:09+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "4334b6cfff968477",
+      "date": "2026-12-15",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "국가수저시대를 열자!",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "기타 : 국회 의원회관 306호",
+      "host": "박주민 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1796950952969.jpg"
+      ],
+      "related_committees": [
+        "행정안전위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-11T10:11:09+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "a5bf24636365abc6",
+      "date": "2026-12-15",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "국내 저탄소·녹색철강 수요 확대를 위한 인센티브 제도 설계 방안 토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제6간담회의실(209호)",
+      "host": "우재준 의원실, 아울러가꾸는터전",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1796687790857.jpg"
+      ],
+      "related_committees": [
+        "산업통상자원중소벤처기업위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-08T09:40:19+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "0b7407d4a889eca7",
+      "date": "2026-12-15",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "time_text": "14:00~16:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "생물다양성·멸종위기 야생동물 보전 및 복원 전략",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제3간담회의실(203호)",
+      "host": "서왕진·박지혜 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1796950844012.jpg"
+      ],
+      "related_committees": [
+        "기후에너지환경노동위원회",
+        "특별위원회",
+        "성평등가족위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-11T10:11:09+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "c999f6ecef2bc8cd",
+      "date": "2026-12-15",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "순풍 육아 처방전",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2소회의실",
+      "host": "김재섭 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1796347120886.jpg"
+      ],
+      "related_committees": [
+        "정무위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "",
+      "origin": "자동"
+    },
+    {
+      "id": "3eec6a908de3837d",
+      "date": "2026-12-15",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "한국인원폭피해자지원특별법 개정 국회 토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제4간담회의실(204호)",
+      "host": "김선민 의원실, 한국인원폭피해자지원특별법 개정 공동대책위, 혁신적 복지국가로 나아가는 사회권선진국포럼",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797210468548.png"
+      ],
+      "related_committees": [
+        "과학기술정보방송통신위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T11:11:08+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "62afcdb4a4b7171f",
+      "date": "2026-12-15",
+      "start_time": "14:30",
+      "end_time": "",
+      "time_text": "14:30",
+      "type": "세미나",
+      "subtype": "",
+      "title": "2026 미래전략 컨퍼런스&PACT 내일상 시상식",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 대회의실",
+      "host": "나경원 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1796729514391.jpg"
+      ],
+      "related_committees": [
+        "기후에너지환경노동위원회",
+        "예산결산특별위원회"
+      ],
+      "status": "취소",
+      "changes": [
+        {
+          "field": "status",
+          "before": "예정",
+          "after": "취소",
+          "at": "2026-12-09T11:11:01+09:00"
+        }
+      ],
+      "changed_at": "2026-12-09T11:11:01+09:00",
+      "added_at": "2026-12-08T21:52:38+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "2b18d279bbc2dd88",
+      "date": "2026-12-15",
+      "start_time": "14:30",
+      "end_time": "",
+      "time_text": "14:30",
+      "type": "세미나",
+      "subtype": "",
+      "title": "2026 인구와기후그리고내일 미래전략 컨퍼런스",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 대회의실",
+      "host": "나경원 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1796803347814.jpg"
+      ],
+      "related_committees": [
+        "기후에너지환경노동위원회",
+        "예산결산특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-09T17:11:00+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "278a7226607dccd5",
+      "date": "2026-12-15",
+      "start_time": "15:00",
+      "end_time": "17:00",
+      "time_text": "15:00~17:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "의료급여수급자 장기요양급여 국가책임 강화를 위한 국회 정책토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제9간담회의실(212호)",
+      "host": "정성호 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797210629125.jpg"
+      ],
+      "related_committees": [
+        "재정경제기획위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T11:11:08+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "0f48a70d8d5e1b7e",
+      "date": "2026-12-15",
+      "start_time": "15:30",
+      "end_time": "",
+      "time_text": "15:30",
+      "type": "세미나",
+      "subtype": "",
+      "title": "조희대 대법원장 부당탄핵·보복탄핵 대국민 보고대회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "기타 : 국회 본관 245호",
+      "host": "조승환 의원실, 여의도연구원, 국민의힘 정책위원회",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261215&endDate=20261215&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797207757273.jpg"
+      ],
+      "related_committees": [
+        "농림축산식품해양수산위원회"
+      ],
+      "status": "취소",
+      "changes": [
+        {
+          "field": "status",
+          "before": "예정",
+          "after": "취소",
+          "at": "2026-12-14T19:14:08+09:00"
+        }
+      ],
+      "changed_at": "2026-12-14T19:14:08+09:00",
+      "added_at": "2026-12-14T10:11:23+09:00",
       "origin": "자동"
     }
   ]
