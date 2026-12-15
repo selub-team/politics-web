@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T14:10:57+09:00",
+  "updated_at": "2026-12-15T16:11:15+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -16346,6 +16346,38 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-10T14:11:06+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "f8ef38356773ae2d",
+      "date": "2026-12-18",
+      "start_time": "15:00",
+      "end_time": "",
+      "time_text": "15:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "디지털사회권 보장을 위한 「디지털포용법」개정 1차 토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제5간담회의실(208호)",
+      "host": "김선민·이주희·서미화·김남국·최혁진 의원실, 조국혁신당 사회권선진국특별위원회, 조국혁신당 혁신정책연구원 등",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261218&endDate=20261218&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797316991200.jpg"
+      ],
+      "related_committees": [
+        "과학기술정보방송통신위원회",
+        "국회운영위원회",
+        "성평등가족위원회",
+        "보건복지위원회",
+        "예산결산특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T16:11:15+09:00",
       "origin": "자동"
     },
     {
