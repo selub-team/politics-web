@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T21:07:15+09:00",
+  "updated_at": "2026-12-15T22:11:03+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -17049,6 +17049,36 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-15T10:11:09+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "006dc2fbe7350ee4",
+      "date": "2026-12-22",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "도서지역 전력공급과 노동환경, 이대로 괜찮은가?",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제10간담회의실(217호)",
+      "host": "김정호·신정훈·최기상·김주영·이용우 의원실, 내일의 공공과 에너지 노동을 생각하는 의원모임, 전국전력산업노동조합연맹",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261222&endDate=20261222&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797336790887.jpg"
+      ],
+      "related_committees": [
+        "기후에너지환경노동위원회",
+        "예산결산특별위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T22:11:03+09:00",
       "origin": "자동"
     },
     {
