@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:11:15+09:00",
+  "updated_at": "2026-12-15T17:11:13+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -15578,6 +15578,36 @@
       "origin": "자동"
     },
     {
+      "id": "5e32a71fbd55ca60",
+      "date": "2026-12-16",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "난치성 고혈압 치료 환경 개선을 위한 정책 토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제9간담회의실(212호)",
+      "host": "한지아·이소희·서명옥·김선민 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261216&endDate=20261216&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797320434950.png"
+      ],
+      "related_committees": [
+        "보건복지위원회",
+        "행정안전위원회",
+        "과학기술정보방송통신위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T17:11:13+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "77885283688a7e45",
       "date": "2026-12-16",
       "start_time": "14:00",
@@ -15914,6 +15944,35 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-10T11:11:07+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "cdf18dc65b15aa6e",
+      "date": "2026-12-17",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "작은 소상공인들의 큰 생태적 가치를 측정하다",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 신관 제2세미나실",
+      "host": "장철민 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261217&endDate=20261217&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797320533927.png"
+      ],
+      "related_committees": [
+        "산업통상자원중소벤처기업위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T17:11:13+09:00",
       "origin": "자동"
     },
     {
