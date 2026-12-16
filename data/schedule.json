@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:14:31+09:00",
+  "updated_at": "2026-12-16T17:51:11+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -14695,6 +14695,30 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-08T09:40:19+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "66e3b540c0939f0f",
+      "date": "2026-12-17",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "국회의장",
+      "subtype": "",
+      "title": "외교안보 4개 국책연구기관 공동학술대회 축사",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "포시즌스호텔 오키드룸",
+      "host": "",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-16T17:51:11+09:00",
       "origin": "자동"
     },
     {
