@@ -1,35 +1,6 @@
 {
-  "updated_at": "2026-12-16T11:14:41+09:00",
-  "failed_sources": [
-    {
-      "type": "본회의",
-      "last_success": "2026-12-16T10:51:35+09:00"
-    },
-    {
-      "type": "위원회",
-      "last_success": "2026-12-16T10:51:35+09:00"
-    },
-    {
-      "type": "국회의장",
-      "last_success": "2026-12-16T10:51:35+09:00"
-    },
-    {
-      "type": "국회부의장",
-      "last_success": "2026-12-16T10:51:35+09:00"
-    },
-    {
-      "type": "정당 주요일정",
-      "last_success": "2026-12-16T10:51:35+09:00"
-    },
-    {
-      "type": "기자회견",
-      "last_success": "2026-12-16T10:51:35+09:00"
-    },
-    {
-      "type": "세미나",
-      "last_success": "2026-12-16T10:51:35+09:00"
-    }
-  ],
+  "updated_at": "2026-12-16T11:30:01+09:00",
+  "failed_sources": [],
   "holidays": [
     {
       "date": "2026-01-01",
@@ -13979,6 +13950,33 @@
       "origin": "자동"
     },
     {
+      "id": "6a2a885bf2206fc6",
+      "date": "2026-12-16",
+      "start_time": "09:00",
+      "end_time": "",
+      "time_text": "09:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "여의도연구원‧국민의힘 정책위원회 공동 주최 <조희대 대법원장 부당탄핵‧보복탄핵 대국민 보고대회>",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 245호",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표",
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-16T11:30:01+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "fdbe3ecddc7759f2",
       "date": "2026-12-16",
       "start_time": "09:00",
@@ -14004,6 +14002,33 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-15T09:11:09+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "0f1d27a71a522911",
+      "date": "2026-12-16",
+      "start_time": "09:30",
+      "end_time": "",
+      "time_text": "09:30",
+      "type": "정당 주요일정",
+      "subtype": "더불어민주당",
+      "title": "제49차 전북 예산성과 최고위원회의",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "전북 김제시 서암어린이집",
+      "host": "더불어민주당",
+      "attendees": [
+        "당대표",
+        "원내대표"
+      ],
+      "url": "https://theminjoo.kr/main/sub/news/schedule.php",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-16T11:30:01+09:00",
       "origin": "자동"
     },
     {
@@ -14061,6 +14086,32 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-15T17:59:58+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "15ffed68e077e82b",
+      "date": "2026-12-16",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "임이자 의원 주최 <제12차 전력수급기본계획, 정부안은 왜 늦어지나 : 기후에너지환경부의 원전정책 진단>",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 의원회관 제3세미나실",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-16T11:30:01+09:00",
       "origin": "자동"
     },
     {
@@ -14153,6 +14204,33 @@
       "origin": "자동"
     },
     {
+      "id": "c3ba7db66280c83c",
+      "date": "2026-12-16",
+      "start_time": "11:00",
+      "end_time": "",
+      "time_text": "11:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "현장 의원총회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "여의도역 5번 출구 한국교직원공제회 앞 광장",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표",
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-16T11:30:01+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "3981f86f1489c88c",
       "date": "2026-12-16",
       "start_time": "13:30",
@@ -14222,6 +14300,58 @@
       ],
       "changed_at": "2026-12-15T21:07:15+09:00",
       "added_at": "2026-12-11T11:11:08+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "cbe70e230a44a18c",
+      "date": "2026-12-16",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "정당 주요일정",
+      "subtype": "더불어민주당",
+      "title": "[풀단 취재] 청년주택 공급 확대를 위한 현장 방문 및 관계자 간담회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "더불어민주당",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "https://theminjoo.kr/main/sub/news/schedule.php",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-16T11:30:01+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "5bd7bf4305cec6a9",
+      "date": "2026-12-16",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "서울여해재단・동아일보 주최 <'이순신, 다시 만나다' 토크콘서트>",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "소피텔 앰배서더 서울 4층 그랜드볼룸(서울 송파구 잠실로 209)",
+      "host": "국민의힘",
+      "attendees": [
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-16T11:30:01+09:00",
       "origin": "자동"
     },
     {
@@ -14459,6 +14589,32 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-14T10:11:23+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "8759274a4024fd8c",
+      "date": "2026-12-16",
+      "start_time": "16:30",
+      "end_time": "",
+      "time_text": "16:30",
+      "type": "정당 주요일정",
+      "subtype": "더불어민주당",
+      "title": "메가성장특별위원회 신임 위원장 임명장 수여식 및 운영방향 간담회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 당대표회의실",
+      "host": "더불어민주당",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "https://theminjoo.kr/main/sub/news/schedule.php",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-16T11:30:01+09:00",
       "origin": "자동"
     },
     {
@@ -15411,6 +15567,37 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-15T21:07:15+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "5a9b04c918c65763",
+      "date": "2026-12-21",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "회계기본법 제정, 누굴 위한 법인가?",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제11간담회의실(216호)",
+      "host": "박민규·김남준·박민규·임문영 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261221&endDate=20261221&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797383433145.png"
+      ],
+      "related_committees": [
+        "정무위원회",
+        "재정경제기획위원회",
+        "예산결산특별위원회",
+        "산업통상자원중소벤처기업위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-16T11:30:01+09:00",
       "origin": "자동"
     },
     {
