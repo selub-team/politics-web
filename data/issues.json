@@ -1,78 +1,64 @@
 {
   "week": "2026-12-14 ~ 2026-12-20",
-  "generated_at": "2026-12-17T06:37:23+09:00",
+  "generated_at": "2026-12-18T06:36:54+09:00",
   "label": "AI 예측",
   "issues": [
     {
       "rank": 1,
-      "title": "조희대 대법원장 탄핵, 헌재 평의와 반대 서명 제출",
-      "summary": "헌법재판소가 12/17 정기 전원부 평의에서 조희대 대법원장 탄핵심판의 진행 상황을 논의할 예정이어서 심판 절차에 관심이 쏠릴 전망이다. 여당은 유엔의 탄핵 우려에 탄핵이 처음부터 선택한 수단은 아니었다고 답했고, 주진우는 탄핵 반대 서명을 헌재에 제출하겠다고 밝혔다.",
+      "title": "조희대 탄핵심판과 여야 대응 공방",
+      "summary": "김민석은 조희대 탄핵이 당 분위기 조성 차원이 아니라고 밝혔고, 국민의힘은 헌법재판소 앞에서 탄핵안 기각을 촉구했다. 12/18 인천지법 부장판사회의를 계기로 탄핵소추의 근거와 재판 독립을 둘러싼 공방이 이어질 전망이다.",
       "related_events": [],
       "sources": [
         {
-          "title": "與, '조희대 탄핵 우려' 표명 유엔에 답신…\"처음부터 선택한 수단 아냐\"",
-          "url": "https://www.newsis.com/view/NISX20261216_0003912046"
+          "title": "김민석, 정청래 발언 수습…\"조희대 탄핵, '분위기 형성' 차원 아냐\"",
+          "url": "https://www.pressian.com/pages/articles/2026121710145373798&ref=rss"
         },
         {
-          "title": "헌재, 17일 정기 전원부 평의…조희대 탄핵심판 진행상황 논의",
-          "url": "https://www.donga.com/news/Society/article/all/20261216/135209211/1"
+          "title": "국힘, 헌재 앞 최고위·1인 시위…\"曺 보복 탄핵 즉시 기각\"",
+          "url": "https://www.newsis.com/view/NISX20261217_0003912884"
         },
         {
-          "title": "주진우 \"조희대 탄핵 반대 서명 50만명 돌파\"…내일 헌재 제출",
-          "url": "https://www.newsis.com/view/NISX20261216_0003912045"
+          "title": "인천지법 단독판사, 대법원장 탄핵소추 우려 표명…18일엔 부장판사회의",
+          "url": "https://www.khan.co.kr/article/202612161548001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "한미 정상회담, 전작권 전환·핵잠 협의 주목",
-      "summary": "12/19 마러라고 한미 정상회담에서 핵추진잠수함과 전시작전통제권 전환이 주요 의제로 다뤄질 전망이다. 미국이 전작권 전환 이후 주한미군의 독립적인 영공통과권을 요구했다는 보도가 나오면서, 전환 조건에 관한 양국의 입장도 주목된다.",
+      "title": "12/19 한미 정상회담, 전작권·핵잠·투자 논의",
+      "summary": "12/19 한미 정상회담에서는 전시작전통제권 전환, 핵추진 잠수함, 대미투자 등이 논의될 전망이다. 임웅순 신임 외교장관이 임명 직후 회담 참석차 방미하는 가운데, 청와대가 강조한 조선 협력이 회담에서 어떻게 다뤄질지도 관심사다.",
       "related_events": [],
       "sources": [
         {
-          "title": "한·미 정상회담, 전작권 담판하나…미국 “전환 후 주한미군 독립적인 영공통과권 달라”",
-          "url": "https://www.khan.co.kr/article/202612161825001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+          "title": "임웅순 신임 외교장관, 임명 직후 한미정상회담 참석차 오후 방미(종합)",
+          "url": "https://www.newsis.com/view/NISX20261217_0003912953"
         },
         {
-          "title": "李·트럼프, 19일 정상회담 개최… 마러라고서 핵잠·전작권 논의",
-          "url": "https://www.segye.com/newsView/20261216516546"
+          "title": "19일 한·미 정상회담…전작권·핵잠·대미투자 등 의제로",
+          "url": "https://www.khan.co.kr/article/202612162123005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
         },
         {
-          "title": "李대통령, 19일 트럼프와 마러라고 정상회담…\"안보협의 가속화\"",
-          "url": "https://www.segye.com/newsView/20261216507509"
+          "title": "청와대 “한·미 정상회담서 조선 협력 방점…핵잠 실무협의 내년 초 재개 기대”",
+          "url": "https://www.khan.co.kr/article/202612161211001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "임웅순·강금실·홍익표 청문보고서 재송부와 임명 여부",
-      "summary": "이재명 대통령이 임웅순·강금실·홍익표의 인사청문보고서 재송부를 요청했다. 임웅순은 이르면 12/17 임명될 수 있다는 보도가 나와, 국민의힘이 홍익표 청문회 불참 방침을 밝힌 가운데 세 사람의 후속 인사 절차에 관심이 모일 전망이다.",
-      "related_events": [
-        "2026-12-14 외교통일위원회"
-      ],
-      "sources": [
-        {
-          "title": "李, 임웅순 이르면 내일 임명…강금실·홍익표도 강행 수순",
-          "url": "https://www.donga.com/news/Politics/article/all/20261216/135211886/1"
-        },
-        {
-          "title": "이재명 대통령, 임웅순·강금실·홍익표 청문보고서 재송부 요청",
-          "url": "https://www.newscj.com/news/articleView.html?idxno=3458052"
-        },
-        {
-          "title": "국힘, 한준호 임명 강행에 “홍익표 청문회 보이콧”",
-          "url": "https://www.chosun.com/politics/assembly/2026/12/14/FGD7X7CJ2JCUZBS7WXEUYXD2PI/"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "김규하 합참의장 후보자 청문회, 전환 후 지휘구조 검증",
-      "summary": "국방위원회가 12/17 김규하 합동참모의장 후보자 인사청문회를 열 예정이다. 후보자가 전작권 전환 이후 하나의 지휘로 통합될 때 효과적이라는 견해를 밝힌 만큼, 전환 이후 지휘구조에 대한 질의가 이어질 전망이다.",
+      "title": "김규하 합참의장 후보자 청문회와 야당 불참",
+      "summary": "12/17 김규하 합참의장 후보자 인사청문회에 야당이 불참했고, 여당은 조희대 탄핵을 청문회와 연계하는 데 이의를 제기했다. 청문회 정회가 보도된 가운데, 야당의 검증 참여 여부와 전작권 전환 이후 지휘구조에 관한 후보자의 입장이 쟁점으로 남을 전망이다.",
       "related_events": [
         "2026-12-17 국방위원회"
       ],
       "sources": [
+        {
+          "title": "[포토] 김규하 합참의장 후보자 인사청문회 정회",
+          "url": "https://www.newscj.com/news/articleView.html?idxno=3458303"
+        },
+        {
+          "title": "野, 합참의장 인사청문회 불참…與 \"조희대 탄핵과 청문회 무슨 관계\"",
+          "url": "https://www.newsis.com/view/NISX20261217_0003912899"
+        },
         {
           "title": "합참의장 후보자, 전작권 전환 후 지휘구조에 “하나의 지휘로 통합될 때 효과적”",
           "url": "https://www.khan.co.kr/article/202612160748001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
@@ -80,24 +66,46 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "한준호 직무회피 검토와 인사청문 제도 논의",
-      "summary": "행안부가 한준호 행정안전부 장관이 직무회피 대상에 해당하는지 검토하고, 신청이 들어올 경우의 후속 조치도 살피고 있다. 국민의힘이 청문회 위증 처벌을 강화하는 법안을 당론 발의했다는 보도도 나와, 직무회피 판단과 청문 제도 논의가 이어질 전망이다.",
+      "rank": 4,
+      "title": "한준호 임명 후 직무회피 검토와 위증 법안",
+      "summary": "한준호 행안부 장관 임명 이후 행안부는 한 장관이 직무회피 대상인지 검토하고 있다. 국민의힘이 청문회 위증 처벌을 강화하는 법안을 당론 발의하면서, 장관의 직무회피 판단과 청문회 제도 개선이 각각 쟁점이 될 전망이다.",
       "related_events": [
         "2026-12-14 행정안전위원회"
       ],
       "sources": [
         {
-          "title": "행안부, 한준호 직무회피 여부 검토…신청 시 후속 조치도(종합)",
-          "url": "https://www.newsis.com/view/NISX20261216_0003912175"
-        },
-        {
-          "title": "행안부, 한준호 ‘직무회피’ 대상 여부 검토…권익위에 의견 구해",
-          "url": "https://www.donga.com/news/Politics/article/all/20261216/135210356/1"
+          "title": "행안부, ‘피고발 한준호’ 직무회피 대상인지 검토",
+          "url": "https://www.donga.com/news/Society/article/all/20261217/135214761/2"
         },
         {
           "title": "“청문회 위증 엄중 처벌”…국힘, ‘한준호 방지법’ 당론 발의",
           "url": "https://www.chosun.com/politics/assembly/2026/12/16/RVL6WIXXU5DU5ITJRTGXVDIWGA/"
+        },
+        {
+          "title": "이 대통령, 한준호 행안부·강유정 문체부 장관 임명안 재가",
+          "url": "https://www.womennews.co.kr/news/articleView.html?idxno=285657"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "홍익표 청문보고서 재송부 요청과 임명 여부",
+      "summary": "국민의힘이 홍익표 통일부 장관 후보자 청문회에 불참한 뒤 대통령이 청문보고서 재송부를 요청했다. 야당의 불참에도 임명이 이뤄질 수 있다는 관측이 나오면서, 보고서 처리와 임명 여부가 외통위의 관심사가 될 전망이다.",
+      "related_events": [
+        "2026-12-14 외교통일위원회"
+      ],
+      "sources": [
+        {
+          "title": "국힘 보이콧 속 임웅순-강금실-홍익표 임명 강행할듯",
+          "url": "https://www.donga.com/news/Politics/article/all/20261217/135214756/2"
+        },
+        {
+          "title": "李대통령, 강금실·홍익표·임웅순 임명 수순…청문보고서 재요청",
+          "url": "https://www.pressian.com/pages/articles/2026121612364292731&ref=rss"
+        },
+        {
+          "title": "野 “이제 전쟁입니다” 홍익표 청문회 보이콧",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/15/CHYVRCIOZVAC7IGQ2OKPJDWR5M/"
         }
       ]
     }
