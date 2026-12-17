@@ -1,35 +1,6 @@
 {
-  "updated_at": "2026-12-17T09:04:28+09:00",
-  "failed_sources": [
-    {
-      "type": "본회의",
-      "last_success": "2026-12-17T08:41:07+09:00"
-    },
-    {
-      "type": "위원회",
-      "last_success": "2026-12-17T08:41:07+09:00"
-    },
-    {
-      "type": "국회의장",
-      "last_success": "2026-12-17T08:41:07+09:00"
-    },
-    {
-      "type": "국회부의장",
-      "last_success": "2026-12-17T08:41:07+09:00"
-    },
-    {
-      "type": "정당 주요일정",
-      "last_success": "2026-12-17T08:41:07+09:00"
-    },
-    {
-      "type": "기자회견",
-      "last_success": "2026-12-17T08:41:07+09:00"
-    },
-    {
-      "type": "세미나",
-      "last_success": "2026-12-17T08:41:07+09:00"
-    }
-  ],
+  "updated_at": "2026-12-17T09:11:00+09:00",
+  "failed_sources": [],
   "holidays": [
     {
       "date": "2026-01-01",
@@ -13507,6 +13478,34 @@
       "origin": "자동"
     },
     {
+      "id": "4b99eb2c70289e94",
+      "date": "2026-12-17",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "내일의 일자리를 위한 해법",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2소회의실",
+      "host": "이용우 의원실, 국회의원연구단체 국회노동포럼, 내일의 공공과 에너지, 노동을 생각하는 의원모임",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261217&endDate=20261217&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797462343614.png"
+      ],
+      "related_committees": [
+        "기후에너지환경노동위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-17T09:11:00+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "92f56ffd216d0ffc",
       "date": "2026-12-17",
       "start_time": "10:00",
@@ -13632,6 +13631,37 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-07T18:04:04+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "d42a891a46d30e51",
+      "date": "2026-12-17",
+      "start_time": "13:00",
+      "end_time": "",
+      "time_text": "13:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "양수발전 새로운 가치와 패러다임 전환",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2간담회의실(202호)",
+      "host": "김소희 ·김용태의원실, 에너지경제",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261217&endDate=20261217&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797462740158.jpg"
+      ],
+      "related_committees": [
+        "기후에너지환경노동위원회",
+        "성평등가족위원회",
+        "특별위원회",
+        "농림축산식품해양수산위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-17T09:11:00+09:00",
       "origin": "자동"
     },
     {
@@ -13864,6 +13894,39 @@
       "origin": "자동"
     },
     {
+      "id": "8726729b3864d226",
+      "date": "2026-12-17",
+      "start_time": "16:00",
+      "end_time": "",
+      "time_text": "16:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "노동환경 개선과 보건의료서비스 질 향상을 위한 보건의료 노동자 노동형태 다양화 방안 토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제3간담회의실(203호)",
+      "host": "이수진·서미화·권향엽·임미애·백선희·전동덕 의원실, 국회 건강과 돌봄 그리고 인권포럼, 일하는 시민연구소",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261217&endDate=20261217&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797463379309.jpg"
+      ],
+      "related_committees": [
+        "보건복지위원회",
+        "성평등가족위원회",
+        "국회운영위원회",
+        "산업통상자원중소벤처기업위원회",
+        "예산결산특별위원회",
+        "농림축산식품해양수산위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-17T09:11:00+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "cd320e36794d9e24",
       "date": "2026-12-17",
       "start_time": "16:00",
@@ -13892,6 +13955,35 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-14T10:11:23+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "8d600bbcbb102fbb",
+      "date": "2026-12-18",
+      "start_time": "09:30",
+      "end_time": "",
+      "time_text": "09:30",
+      "type": "세미나",
+      "subtype": "",
+      "title": "인도주의 세미나",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제1소회의실",
+      "host": "남인순·이만희·서영석·백종헌 의원실, 대한적십자사",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261218&endDate=20261218&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797463793328.jpg"
+      ],
+      "related_committees": [
+        "보건복지위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-17T09:11:00+09:00",
       "origin": "자동"
     },
     {
@@ -14010,7 +14102,7 @@
       "attendees": [],
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261218&endDate=20261218&searchGubun=search",
       "attachments": [
-        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797333739016.jpg"
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797463505940.jpg"
       ],
       "related_committees": [
         "법제사법위원회",
@@ -14078,7 +14170,7 @@
       "attendees": [],
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261218&endDate=20261218&searchGubun=search",
       "attachments": [
-        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1796876248448.jpg"
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797463216924.jpg"
       ],
       "related_committees": [
         "국회운영위원회",
@@ -14090,6 +14182,35 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-10T14:11:06+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "23d36f631d5a7c7a",
+      "date": "2026-12-18",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "사전투표 폐지와 '본투표 이틀제' 도입을 위한 입법 정책 세미나",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 신관 제2세미나실",
+      "host": "박충권·김장겸 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261218&endDate=20261218&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797462613672.jpg"
+      ],
+      "related_committees": [
+        "외교통일위원회",
+        "과학기술정보방송통신위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-17T09:11:00+09:00",
       "origin": "자동"
     },
     {
@@ -14142,7 +14263,7 @@
       "attendees": [],
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261218&endDate=20261218&searchGubun=search",
       "attachments": [
-        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797316991200.jpg"
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797463119904.jpg"
       ],
       "related_committees": [
         "과학기술정보방송통신위원회",
@@ -14404,11 +14525,11 @@
       "special_committee": "",
       "agenda": [],
       "location": "의원회관 제11간담회의실(216호)",
-      "host": "박민규·김남준·박민규·임문영 의원실",
+      "host": "박민규·김남준·임문영 의원실",
       "attendees": [],
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261221&endDate=20261221&searchGubun=search",
       "attachments": [
-        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797383433145.png"
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797463578923.png"
       ],
       "related_committees": [
         "정무위원회",
@@ -14526,7 +14647,7 @@
       "attendees": [],
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261221&endDate=20261221&searchGubun=search",
       "attachments": [
-        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797333400498.jpg"
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797462405230.jpg"
       ],
       "related_committees": [
         "행정안전위원회",
@@ -14737,6 +14858,65 @@
       "origin": "자동"
     },
     {
+      "id": "33866a71b61b744a",
+      "date": "2026-12-22",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "택시 간주근로시간제 문제점과 개선방안 국회 토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제11간담회의실(216호)",
+      "host": "서왕진·이용우·윤종오 의원실, 공공운수노조, 공공운수노조 택시지부 택시고공농성 투쟁 승리 시민사회단체 지원대책위원회",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261222&endDate=20261222&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797463006962.jpg"
+      ],
+      "related_committees": [
+        "기후에너지환경노동위원회",
+        "특별위원회",
+        "국토교통위원회",
+        "국회운영위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-17T09:11:00+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "8e33842ca503a030",
+      "date": "2026-12-22",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "2026 국민의힘 서울시당 광역·기초의원 워크숍",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회도서관 대강당",
+      "host": "조은희 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261222&endDate=20261222&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797463677782.jpg"
+      ],
+      "related_committees": [
+        "문화체육관광위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-17T09:11:00+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "006dc2fbe7350ee4",
       "date": "2026-12-22",
       "start_time": "14:00",
@@ -14907,6 +15087,35 @@
       "changes": [],
       "changed_at": "",
       "added_at": "",
+      "origin": "자동"
+    },
+    {
+      "id": "0609b3441e568ea4",
+      "date": "2026-12-23",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "time_text": "14:00~16:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "자율주행자동차의 국내 안전기준 마련 및 제도화 로드맵을 위한 국회 정책토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 신관 제1세미나실",
+      "host": "황운하·모경종 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261223&endDate=20261223&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797462850766.jpg"
+      ],
+      "related_committees": [
+        "국토교통위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-17T09:11:00+09:00",
       "origin": "자동"
     },
     {
