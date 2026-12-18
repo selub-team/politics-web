@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:01:23+09:00",
+  "updated_at": "2026-12-18T11:11:06+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -13296,7 +13296,7 @@
       "attendees": [],
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261218&endDate=20261218&searchGubun=search",
       "attachments": [
-        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797463119904.jpg"
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797557802566.jpg"
       ],
       "related_committees": [
         "과학기술정보방송통신위원회",
@@ -13472,6 +13472,34 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-15T21:07:15+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "5293cdc0beb4f08d",
+      "date": "2026-12-21",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "청년 농업인 농업의 미래를 말하다: 1차 청년 농업인의 현실과 문제 진단",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제1소회의실",
+      "host": "임이자 의원실, 상주시처ㅇ, 문경시청, 한국후계농업경영인중앙연합회",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261221&endDate=20261221&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797557532313.jpg"
+      ],
+      "related_committees": [
+        "재정경제기획위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-18T11:11:06+09:00",
       "origin": "자동"
     },
     {
@@ -13693,6 +13721,63 @@
       "origin": "자동"
     },
     {
+      "id": "92576a1a325ec462",
+      "date": "2026-12-21",
+      "start_time": "14:00",
+      "end_time": "16:40",
+      "time_text": "14:00~16:40",
+      "type": "세미나",
+      "subtype": "",
+      "title": "수소경제 이행 기본계획 추진 현황 점검 및 향후 방안 논의",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제9간담회의실(212호)",
+      "host": "이종배 의원실, 국회수소경제포럼",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261221&endDate=20261221&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797556969047.jpg"
+      ],
+      "related_committees": [
+        "기후에너지환경노동위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-18T11:11:06+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "436333c17c7d6dd1",
+      "date": "2026-12-21",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "수출 1조 달러 시대의 명암, 위기의 대한민국 중소기업",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제3간담회의실(203호)",
+      "host": "조배숙 의원실, 국민의힘 정책위원회",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261221&endDate=20261221&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797557944639.png"
+      ],
+      "related_committees": [
+        "보건복지위원회",
+        "예산결산특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-18T11:11:06+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "4ba0422bc6fd8b18",
       "date": "2026-12-21",
       "start_time": "14:00",
@@ -13834,6 +13919,34 @@
       "origin": "자동"
     },
     {
+      "id": "ab33a41a6467c8b8",
+      "date": "2026-12-22",
+      "start_time": "07:30",
+      "end_time": "",
+      "time_text": "07:30",
+      "type": "세미나",
+      "subtype": "",
+      "title": "내일의 공공과 에너지, 노동을 생각하는 의원모임",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2간담회의실(202호)",
+      "host": "김주영 의원실, 내일의 공공과 에너지, 노동을 생각하는 의원모임",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261222&endDate=20261222&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797556867789.jpg"
+      ],
+      "related_committees": [
+        "기후에너지환경노동위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-18T11:11:06+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "5f869c8c19aee1d8",
       "date": "2026-12-22",
       "start_time": "10:00",
@@ -13933,6 +14046,34 @@
       "origin": "자동"
     },
     {
+      "id": "91b2ca29956da2ac",
+      "date": "2026-12-22",
+      "start_time": "10:00",
+      "end_time": "12:00",
+      "time_text": "10:00~12:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "대학은 탄소중립의 사각지대 인가",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제5간담회의실(208호)",
+      "host": "신정훈 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261222&endDate=20261222&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797556644334.jpg"
+      ],
+      "related_committees": [
+        "기후에너지환경노동위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-18T11:11:06+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "3dd98fb676d08965",
       "date": "2026-12-22",
       "start_time": "10:00",
@@ -14022,6 +14163,36 @@
       "origin": "자동"
     },
     {
+      "id": "b76ea7ed7af3f630",
+      "date": "2026-12-22",
+      "start_time": "10:30",
+      "end_time": "",
+      "time_text": "10:30",
+      "type": "세미나",
+      "subtype": "",
+      "title": "소상공인 미래 정책을 말하다 연속 토론회 2차 : 소상공인 부채위기 극복과 금융지원체계 혁신",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제6간담회의실(209호)",
+      "host": "오세희·장철민·김승원·권향엽·박희승 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261222&endDate=20261222&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797556571231.jpg"
+      ],
+      "related_committees": [
+        "산업통상자원중소벤처기업위원회",
+        "특별위원회",
+        "예산결산특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-18T11:11:06+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "8e33842ca503a030",
       "date": "2026-12-22",
       "start_time": "14:00",
@@ -14047,6 +14218,35 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-17T09:11:00+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "4c4045ab9748687e",
+      "date": "2026-12-22",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "가스·석유 통합, 진정한 국가경쟁력 강화를 위한 제안",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "기타 : 국회 본청 316호 간담회실",
+      "host": "차규근·안호영·김종민 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261222&endDate=20261222&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797557714455.jpg"
+      ],
+      "related_committees": [
+        "산업통상자원중소벤처기업위원회",
+        "기후에너지환경노동위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-18T11:11:06+09:00",
       "origin": "자동"
     },
     {
@@ -14239,7 +14439,7 @@
       "attendees": [],
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261223&endDate=20261223&searchGubun=search",
       "attachments": [
-        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797462850766.jpg"
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797557629080.jpg"
       ],
       "related_committees": [
         "국토교통위원회",
@@ -14292,15 +14492,19 @@
       "special_committee": "",
       "agenda": [],
       "location": "의원회관 제11간담회의실(216호)",
-      "host": "김윤 의원실",
+      "host": "김윤·이수진·권향엽·김윤·백선희·서미화·임미애 의원실, 국회 건강과 돌봄 그리고 인권 포럼",
       "attendees": [],
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261223&endDate=20261223&searchGubun=search",
       "attachments": [
-        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797334374795.jpg"
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797557430142.jpg"
       ],
       "related_committees": [
         "국회운영위원회",
-        "보건복지위원회"
+        "보건복지위원회",
+        "성평등가족위원회",
+        "산업통상자원중소벤처기업위원회",
+        "예산결산특별위원회",
+        "농림축산식품해양수산위원회"
       ],
       "status": "예정",
       "changes": [],
@@ -14513,6 +14717,32 @@
       "changes": [],
       "changed_at": "",
       "added_at": "",
+      "origin": "자동"
+    },
+    {
+      "id": "eda4174d949f8920",
+      "date": "2026-12-30",
+      "start_time": "13:30",
+      "end_time": "16:00",
+      "time_text": "13:30~16:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "한국인 식사가이드 무엇이 문제인가: 제16차 K-바이오헬스 포럼",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2소회의실",
+      "host": "박지원 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261230&endDate=20261230&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797557111466.jpg"
+      ],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-18T11:11:06+09:00",
       "origin": "자동"
     },
     {
