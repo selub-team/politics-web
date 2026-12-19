@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:11:02+09:00",
+  "updated_at": "2026-12-19T18:52:14+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -12221,6 +12221,38 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-15T21:07:15+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "ef854dae9336fa91",
+      "date": "2026-12-18",
+      "start_time": "10:20",
+      "end_time": "12:00",
+      "time_text": "10:20~12:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "남양주형 공유주택의 정책 방향",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 신관 제3세미나실",
+      "host": "차규근·최민희·김병주·김용민 의원실, 남양주시",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261218&endDate=20261218&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797645540156.png"
+      ],
+      "related_committees": [
+        "산업통상자원중소벤처기업위원회",
+        "문화체육관광위원회",
+        "국방위원회",
+        "특별위원회",
+        "법제사법위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-19T18:52:14+09:00",
       "origin": "자동"
     },
     {
