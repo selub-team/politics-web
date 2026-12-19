@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:11:05+09:00",
+  "updated_at": "2026-12-19T10:11:15+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -13740,6 +13740,42 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-17T17:01:26+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "d3c46a4b5f292e36",
+      "date": "2026-12-22",
+      "start_time": "10:30",
+      "end_time": "",
+      "time_text": "10:30",
+      "type": "세미나",
+      "subtype": "",
+      "title": "국민을 위한 사법개혁 법원행정처 폐지와 사법행정의 민주화",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "기타 : 국회 본관 원내대표 회의실",
+      "host": "이성윤·정청래·조승래·최민희·문정복·임오경·장경태·한민수·권향엽·김영환·박지원·한창민·박은정 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261222&endDate=20261222&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797642012853.jpg"
+      ],
+      "related_committees": [
+        "법제사법위원회",
+        "외교통일위원회",
+        "재정경제기획위원회",
+        "문화체육관광위원회",
+        "국토교통위원회",
+        "특별위원회",
+        "정무위원회",
+        "산업통상자원중소벤처기업위원회",
+        "예산결산특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-19T10:11:15+09:00",
       "origin": "자동"
     },
     {
