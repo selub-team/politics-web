@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T22:41:01+09:00",
+  "updated_at": "2026-12-20T00:09:35+09:00",
   "failed_sources": [],
   "events": [
     {
@@ -18470,6 +18470,30 @@
       "type": "기념일",
       "subtype": "국제 기념일",
       "title": "유엔 아랍어의 날",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "",
+      "origin": "자동"
+    },
+    {
+      "id": "anniv-2026-12-19-0584094f",
+      "date": "2026-12-19",
+      "start_time": "",
+      "end_time": "",
+      "time_text": "",
+      "type": "기념일",
+      "subtype": "기타 기념일",
+      "title": "윤봉길 의사 순국일",
       "committee": "",
       "special_committee": "",
       "agenda": [],
