@@ -1,35 +1,6 @@
 {
-  "updated_at": "2026-12-19T11:14:46+09:00",
-  "failed_sources": [
-    {
-      "type": "본회의",
-      "last_success": "2026-12-19T10:51:03+09:00"
-    },
-    {
-      "type": "위원회",
-      "last_success": "2026-12-19T10:51:03+09:00"
-    },
-    {
-      "type": "국회의장",
-      "last_success": "2026-12-19T10:51:03+09:00"
-    },
-    {
-      "type": "국회부의장",
-      "last_success": "2026-12-19T10:51:03+09:00"
-    },
-    {
-      "type": "정당 주요일정",
-      "last_success": "2026-12-19T10:51:03+09:00"
-    },
-    {
-      "type": "기자회견",
-      "last_success": "2026-12-19T10:51:03+09:00"
-    },
-    {
-      "type": "세미나",
-      "last_success": "2026-12-19T10:51:03+09:00"
-    }
-  ],
+  "updated_at": "2026-12-19T11:30:15+09:00",
+  "failed_sources": [],
   "holidays": [
     {
       "date": "2026-01-01",
@@ -12797,6 +12768,42 @@
       "origin": "자동"
     },
     {
+      "id": "03c9c6891877c619",
+      "date": "2026-12-21",
+      "start_time": "09:30",
+      "end_time": "",
+      "time_text": "09:30",
+      "type": "세미나",
+      "subtype": "",
+      "title": "노후소득보장과 지속가능성, 세대간 형평성을 위한 연금 구조개혁",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 신관 제2세미나실",
+      "host": "남인순·김남희·서영석·오기형·이수진·김윤·모경종·박지원·박홍배·안도걸·전진숙 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261221&endDate=20261221&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797644060599.jpg"
+      ],
+      "related_committees": [
+        "보건복지위원회",
+        "특별위원회",
+        "법제사법위원회",
+        "재정경제기획위원회",
+        "성평등가족위원회",
+        "국회운영위원회",
+        "국토교통위원회",
+        "정무위원회",
+        "예산결산특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-19T11:30:15+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "bd88da1ea646623d",
       "date": "2026-12-21",
       "start_time": "09:30",
@@ -13051,6 +13058,40 @@
       "origin": "자동"
     },
     {
+      "id": "e5c7014392a07e41",
+      "date": "2026-12-21",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "경인선 지하화! 인천 원도심 대전환의 기회로",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제10간담회의실(217호)",
+      "host": "허종식·김교흥·노종면·맹성규·박선원·송영길·유동수·허종식 의원실, 더불어민주당 인천시당",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261221&endDate=20261221&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797644494882.jpg"
+      ],
+      "related_committees": [
+        "보건복지위원회",
+        "예산결산특별위원회",
+        "문화체육관광위원회",
+        "외교통일위원회",
+        "국방위원회",
+        "정보위원회",
+        "정무위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-19T11:30:15+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "4422a0aba6d2e8bf",
       "date": "2026-12-21",
       "start_time": "10:00",
@@ -13107,6 +13148,34 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-18T11:11:06+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "fd47148a90e3d63c",
+      "date": "2026-12-21",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "청년 대출, 무엇이 문제인가",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제1간담회의실(201호)",
+      "host": "윤상현 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261221&endDate=20261221&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797644669522.jpg"
+      ],
+      "related_committees": [
+        "법제사법위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-19T11:30:15+09:00",
       "origin": "자동"
     },
     {
@@ -13253,16 +13322,15 @@
       "special_committee": "",
       "agenda": [],
       "location": "의원회관 제4간담회의실(204호)",
-      "host": "윤후덕·백승아·허영 의원실 등",
+      "host": "윤후덕·백승아·이인선 의원실",
       "attendees": [],
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261221&endDate=20261221&searchGubun=search",
       "attachments": [
-        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797207882222.jpg"
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797645018052.jpg"
       ],
       "related_committees": [
         "재정경제기획위원회",
         "교육위원회",
-        "국토교통위원회",
         "예산결산특별위원회"
       ],
       "status": "예정",
@@ -13772,6 +13840,35 @@
       "origin": "자동"
     },
     {
+      "id": "880742c1aceab049",
+      "date": "2026-12-22",
+      "start_time": "10:30",
+      "end_time": "12:00",
+      "time_text": "10:30~12:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "AI 시대 새로운 교육 및 평가 전환에 대한 토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제8간담회의실(211호)",
+      "host": "강경숙 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261222&endDate=20261222&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797643248061.png"
+      ],
+      "related_committees": [
+        "교육위원회",
+        "예산결산특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-19T11:30:15+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "d3c46a4b5f292e36",
       "date": "2026-12-22",
       "start_time": "10:30",
@@ -13820,11 +13917,11 @@
       "special_committee": "",
       "agenda": [],
       "location": "의원회관 제6간담회의실(209호)",
-      "host": "오세희·장철민·김승원·권향엽·박희승 의원실",
+      "host": "오세희·장철민·김승원·권향엽·박희승·차규근 의원실",
       "attendees": [],
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261222&endDate=20261222&searchGubun=search",
       "attachments": [
-        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797556571231.jpg"
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797644892387.jpg"
       ],
       "related_committees": [
         "산업통상자원중소벤처기업위원회",
@@ -14010,6 +14107,37 @@
       "origin": "자동"
     },
     {
+      "id": "ad751fb45f302453",
+      "date": "2026-12-23",
+      "start_time": "10:00",
+      "end_time": "12:00",
+      "time_text": "10:00~12:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "「근로자퇴직급여보장법」 전부개정안 입법 토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 신관 제3세미나실",
+      "host": "최기상·이학영·박정·어기구·신정훈·안호영·김주영·박해철·이건태·박지혜·김태선 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261223&endDate=20261223&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797643661935.jpg"
+      ],
+      "related_committees": [
+        "기후에너지환경노동위원회",
+        "예산결산특별위원회",
+        "특별위원회",
+        "성평등가족위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-19T11:30:15+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "60615f31e50addc9",
       "date": "2026-12-23",
       "start_time": "10:30",
@@ -14094,6 +14222,36 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-17T09:11:00+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "cdc2af869890ae3b",
+      "date": "2026-12-23",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "time_text": "14:00~16:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "제5차 교통약자 이동편의증진계획(안) 및 「교통약자법」 전부개정안 공청회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 대회의실",
+      "host": "윤종군·서미화 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261223&endDate=20261223&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797643123393.jpg"
+      ],
+      "related_committees": [
+        "국토교통위원회",
+        "보건복지위원회",
+        "국회운영위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-19T11:30:15+09:00",
       "origin": "자동"
     },
     {
