@@ -1,65 +1,61 @@
 {
   "week": "2026-12-21 ~ 2026-12-27",
-  "generated_at": "2026-12-20T06:27:59+09:00",
+  "generated_at": "2026-12-21T06:45:20+09:00",
   "label": "AI 예측",
   "issues": [
     {
       "rank": 1,
-      "title": "조희대 대법원장 탄핵, 헌재 답변서와 대학가 반응",
-      "summary": "조희대 측은 국회가 탄핵소추권을 남용했다는 입장으로 12/21 헌재에 답변서를 제출할 예정이다. 여당 법사위원 김남희가 탄핵 추진 과정에서 숙의와 국민 설득이 부족했다고 사과한 가운데, 12/22 연세대 학생총회도 열릴 예정이어서 소추 절차와 명분을 둘러싼 논쟁이 이어질 전망이다.",
+      "title": "조희대 탄핵심판 준비와 대학가 반대 움직임",
+      "summary": "국회 측은 12/20 법률대리인단 9명을 발표했고, 조희대 측은 조기 각하 주장을 담은 답변서를 준비 중인 것으로 보도됐다. 12/22 연세대에서 탄핵소추 규탄 학생총회가 예정돼 있어 심판 절차와 별개로 탄핵 추진을 둘러싼 정치권 공방도 이어질 전망이다.",
       "related_events": [],
       "sources": [
         {
-          "title": "與법사위원 김남희 “曺탄핵 추진 과정서 숙의·국민설득 부족” 사과",
-          "url": "https://www.sisajournal.com/news/articleView.html?idxno=398149"
+          "title": "“조희대 탄핵 인용 이끌어낼 것” 국회 대리인단에 한동수·서상범 등 9명 발표",
+          "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339225"
+        },
+        {
+          "title": "조희대 측, '조기 각하' 힘 준 답변서 마무리 수순…담길 내용은",
+          "url": "https://www.newsis.com/view/NISX20261219_0003916084"
         },
         {
           "title": "고려대 ‘핫팩 총회’가 불 댕긴 대학가 ‘반탄’…연세대도 22일 연다",
           "url": "https://www.donga.com/news/Society/article/all/20261219/135229632/1"
-        },
-        {
-          "title": "조희대 측 “국회, 탄핵소추권 남용”…21일 헌재에 답변서 제출",
-          "url": "https://www.donga.com/news/Society/article/all/20261218/135226171/1"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "공공기관 2차 이전 계획 공개…한국은행 포함 여부",
-      "summary": "이 대통령은 한국은행도 지방 이전의 예외가 아니라며 국가 정책에 협조하라고 했고, 국민의힘은 중앙은행 독립성과 금융안정, 국민 부담을 이유로 반대했다. 12/23 공공기관 2차 이전 계획이 공개되면 한국은행 포함 여부가 쟁점이 될 전망이다.",
+      "title": "12/22 본회의와 연말 민생법안 처리 변수",
+      "summary": "민주당이 12/22 본회의 개최를 추진하는 가운데 국민의힘은 필리버스터로 대응할 가능성이 보도됐다. 필리버스터 실시 여부가 연말 민생법안 처리 일정의 변수가 될 전망이다.",
       "related_events": [],
       "sources": [
         {
-          "title": "李대통령 “한은도 예외 없다”…지방 이전 반발에 “국가 정책 협조를”",
-          "url": "https://www.sisajournal.com/news/articleView.html?idxno=398150"
+          "title": "민주당, 22일 국회 본회의 개최… 국힘 ‘필리버스터’ 대응 전망",
+          "url": "https://www.newscj.com/news/articleView.html?idxno=3458902"
         },
         {
-          "title": "국힘, 한은 본점 이전설에 '3불가론'…\"독립성 훼손·금융안정 위협·국민부담\"",
-          "url": "https://www.newsis.com/view/NISX20261218_0003914862"
-        },
-        {
-          "title": "“욕먹더라도 보내겠다”던 공공기관 2차 이전 계획, 23일 공개…한은 포함될까",
-          "url": "https://www.khan.co.kr/article/202612180600021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+          "title": "조희대 탄핵 후폭풍에 정국 냉각…연말 민생법안 처리도 비상",
+          "url": "https://www.newsis.com/view/NISX20261218_0003915643"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "법원행정처 폐지, 민주당 사법개혁 토론회 의제로",
-      "summary": "정청래·최민희 등이 공동 주최하는 12/22 사법개혁 토론회에서 법원행정처 폐지가 의제로 다뤄질 예정이다. 토론회에서는 법원행정처 폐지 구상과 이를 입법으로 옮기는 문제가 주목받을 전망이다.",
+      "title": "2차 공공기관 이전 계획과 한국은행 포함 여부",
+      "summary": "이재명 대통령은 한국은행이 대구나 세종에서도 독립적으로 업무를 수행할 수 있다는 취지로 밝혔고, 한국은행과 국민의힘은 이전 문제에 반발했다. 12/23 공개 예정인 2차 공공기관 이전 계획에 한국은행이 포함되는지가 이번 주 쟁점이 될 전망이다.",
       "related_events": [],
       "sources": [
         {
-          "title": "민주당 친청계, 22일 사법개혁 토론 공동 주최",
-          "url": "https://www.segye.com/newsView/20261218514544"
+          "title": "[속보] 李대통령, 한국은행 이전 반발에 “대구·세종서 독립 업무 안 되는 건 아냐”",
+          "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339227"
         },
         {
-          "title": "[단독]정청래·최민희 등 22일 사법개혁 토론 공동주최…\"법원행정처 폐지\"",
-          "url": "https://www.newsis.com/view/NISX20261218_0003915666"
+          "title": "국민의힘, 李대통령 한은 이전 발언에 “스탈린식 협박” “관치 시즌2”",
+          "url": "https://www.sisajournal.com/news/articleView.html?idxno=398157"
         },
         {
-          "title": "김용민 \"曺탄핵 넘어 사법개혁 입법 추진해야…법원행정처 폐지\"",
-          "url": "https://www.newsis.com/view/NISX20261218_0003915328"
+          "title": "“욕먹더라도 보내겠다”던 공공기관 2차 이전 계획, 23일 공개…한은 포함될까",
+          "url": "https://www.khan.co.kr/article/202612180600021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
         }
       ]
     }
