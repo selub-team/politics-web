@@ -48,7 +48,11 @@ jobs:
       run:
         working-directory: schedule
     steps:
+      # 앞 실행이 끝나기를 기다린 경우에도 그 실행이 올린 최신 파일 위에서 작업해요.
+      # (기본값은 실행이 요청된 순간의 커밋이라, 올릴 때 같은 파일이 부딪혀 실패했어요)
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
