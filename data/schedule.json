@@ -1,35 +1,6 @@
 {
-  "updated_at": "2026-12-22T06:54:41+09:00",
-  "failed_sources": [
-    {
-      "type": "본회의",
-      "last_success": "2026-12-22T06:31:09+09:00"
-    },
-    {
-      "type": "위원회",
-      "last_success": "2026-12-22T06:31:09+09:00"
-    },
-    {
-      "type": "국회의장",
-      "last_success": "2026-12-22T06:31:09+09:00"
-    },
-    {
-      "type": "국회부의장",
-      "last_success": "2026-12-22T06:31:09+09:00"
-    },
-    {
-      "type": "정당 주요일정",
-      "last_success": "2026-12-22T06:31:09+09:00"
-    },
-    {
-      "type": "기자회견",
-      "last_success": "2026-12-22T06:31:09+09:00"
-    },
-    {
-      "type": "세미나",
-      "last_success": "2026-12-22T06:31:09+09:00"
-    }
-  ],
+  "updated_at": "2026-12-22T06:55:33+09:00",
+  "failed_sources": [],
   "holidays": [
     {
       "date": "2026-01-01",
@@ -10871,6 +10842,34 @@
       "origin": "자동"
     },
     {
+      "id": "0aa6077ffbd1f0d9",
+      "date": "2026-12-19",
+      "start_time": "10:58",
+      "end_time": "",
+      "time_text": "10:58",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "국민의힘 최수진 의원(원내수석대변인) 브리핑",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "최수진 의원(국민의힘)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "국회운영위원회",
+        "산업통상자원중소벤처기업위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T06:55:33+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "anniv-2026-12-19-0584094f",
       "date": "2026-12-19",
       "start_time": "",
@@ -10892,6 +10891,116 @@
       "changes": [],
       "changed_at": "",
       "added_at": "",
+      "origin": "자동"
+    },
+    {
+      "id": "0ddd27d084fea791",
+      "date": "2026-12-20",
+      "start_time": "09:30",
+      "end_time": "",
+      "time_text": "09:30",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "국민의힘 최수진 의원(원내수석대변인) 브리핑",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "최수진 의원(국민의힘)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "국회운영위원회",
+        "산업통상자원중소벤처기업위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T06:55:33+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "e27040f78590148f",
+      "date": "2026-12-20",
+      "start_time": "10:23",
+      "end_time": "",
+      "time_text": "10:23",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "국회 조희대 대법원장 탄핵소추단 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "서영교 의원(더불어민주당), 박주민 의원(더불어민주당), 김의겸 의원(더불어민주당), 김기표 의원(더불어민주당), 한창민 의원(사회민주당), 차규근 의원(조국혁신당)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "법제사법위원회",
+        "행정안전위원회",
+        "특별위원회",
+        "정무위원회",
+        "산업통상자원중소벤처기업위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T06:55:33+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "11b7995a5ad249b7",
+      "date": "2026-12-20",
+      "start_time": "11:00",
+      "end_time": "",
+      "time_text": "11:00",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "김기현 의원 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "김기현 의원(국민의힘)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "기후에너지환경노동위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T06:55:33+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "ad698efdd5619eb2",
+      "date": "2026-12-20",
+      "start_time": "11:21",
+      "end_time": "",
+      "time_text": "11:21",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "국민의힘 최보윤 의원(수석대변인) 브리핑",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "최보윤 의원(국민의힘)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "보건복지위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T06:55:33+09:00",
       "origin": "자동"
     },
     {
@@ -11227,7 +11336,7 @@
         "[2219463] 식품 등의 표시ㆍ광고에 관한 법률 일부개정법률안(서미화의원 대표발의)",
         "[2220991] 식품위생법 일부개정법률안(박용갑의원 대표발의)",
         "[2203088] 위생용품 관리법 일부개정법률안(전진숙의원 대표발의)",
-        "국민건강보험법 일부개정법률안(대안) (위원장) (2026-12-07 회부)",
+        "국민건강보험법 일부개정법률안(대안)(위원장)",
         "기초연금법 일부개정법률안(대안)(위원장)",
         "노인장기요양보험법 일부개정법률안(대안)(위원장)",
         "마약류 관리에 관한 법률 일부개정법률안(대안)(위원장)",
@@ -11245,7 +11354,17 @@
         "스토킹방지 및 피해자보호 등에 관한 법률 일부개정법률안(대안)(위원장)",
         "[2218642] 인구감소지역 지원 특별법 일부개정법률안(이광희의원 대표발의)",
         "국가공무원법 일부개정법률안(대안)(위원장)",
-        "지방공무원법 일부개정법률안(대안)(위원장)"
+        "지방공무원법 일부개정법률안(대안)(위원장)",
+        "증인 고발의 건",
+        "서류등 제출 요구의 건",
+        "[2221927] 지방세기본법 일부개정법률안(정부)",
+        "[2224180] 지방세법 일부개정법률안(대안)(위원장)",
+        "[2222861] 지방자치단체 기금관리기본법 일부개정법률안(이해식의원 대표발의)",
+        "[2224181] 지방세징수법 일부개정법률안(대안)(위원장)",
+        "[2224185] 지방행정제재ㆍ부과금의 징수 등에 관한 법률 일부개정법률안(대안)(위원장)",
+        "[2224184] 지방세특례제한법 일부개정법률안(대안)(위원장)",
+        "[2224186] 전남광주통합특별시 설치를 위한 특별법 일부개정법률안(대안)(위원장)",
+        "[2224187] 대한민국과 미합중국 간의 범죄 예방과 대처를 위한 협력 증진에 관한 협정의 이행에 관한 특별법안(대안)(위원장)"
       ],
       "location": "",
       "host": "",
@@ -11448,6 +11567,32 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-21T09:29:52+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "95bed43b79501a00",
+      "date": "2026-12-21",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "대법원장 탄핵 규탄 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "성일종 의원(국민의힘) 외",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "국방위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T06:55:33+09:00",
       "origin": "자동"
     },
     {
@@ -11674,6 +11819,34 @@
       "origin": "자동"
     },
     {
+      "id": "0a7de013a7b10047",
+      "date": "2026-12-21",
+      "start_time": "10:29",
+      "end_time": "",
+      "time_text": "10:29",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "더불어민주당 이주희 의원(원내대변인) 브리핑",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "이주희 의원(더불어민주당)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "과학기술정보방송통신위원회",
+        "국회운영위원회",
+        "성평등가족위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T06:55:33+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "ed98f82c6015cd7b",
       "date": "2026-12-21",
       "start_time": "10:30",
@@ -11697,6 +11870,86 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-21T09:29:52+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "d6e22bc9551ca337",
+      "date": "2026-12-21",
+      "start_time": "10:40",
+      "end_time": "",
+      "time_text": "10:40",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "새벽배송 규제 방안 규탄 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "우재준 의원(국민의힘) 외",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "산업통상자원중소벤처기업위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T06:55:33+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "260c0a5c8e4c5e33",
+      "date": "2026-12-21",
+      "start_time": "11:00",
+      "end_time": "",
+      "time_text": "11:00",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "강원도 상급종합병원 지정 관련 입장 발표 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "허영 의원(더불어민주당)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "국토교통위원회",
+        "예산결산특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T06:55:33+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "19b2e218d02cd6da",
+      "date": "2026-12-21",
+      "start_time": "11:22",
+      "end_time": "",
+      "time_text": "11:22",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "동물복지진흥원의 나아갈 길을 위한 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "차규근 의원(조국혁신당) 외",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "산업통상자원중소벤처기업위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T06:55:33+09:00",
       "origin": "자동"
     },
     {
@@ -11724,6 +11977,58 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-21T09:29:52+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "54e26e35a7f4f288",
+      "date": "2026-12-21",
+      "start_time": "13:40",
+      "end_time": "",
+      "time_text": "13:40",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "정치 현안 관련 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "최민희 의원(더불어민주당)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "문화체육관광위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T06:55:33+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "131c2c362270b284",
+      "date": "2026-12-21",
+      "start_time": "13:58",
+      "end_time": "",
+      "time_text": "13:58",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "대법원장 탄핵 반대 여성유권자연맹 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "김장겸 의원(국민의힘) 외",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "과학기술정보방송통신위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T06:55:33+09:00",
       "origin": "자동"
     },
     {
@@ -11990,6 +12295,62 @@
       "origin": "자동"
     },
     {
+      "id": "585fb7038787b0e8",
+      "date": "2026-12-21",
+      "start_time": "14:11",
+      "end_time": "",
+      "time_text": "14:11",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "국회 법제사법위원회 소속 국민의힘 위원 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "박형수 의원(국민의힘), 주진우 의원(국민의힘), 김민전 의원(국민의힘)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "법제사법위원회",
+        "특별위원회",
+        "국회운영위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T06:55:33+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "89e125f34341b463",
+      "date": "2026-12-21",
+      "start_time": "14:20",
+      "end_time": "",
+      "time_text": "14:20",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "초광역특구법안 철회 촉구 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "정혜경 의원(진보당)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "기후에너지환경노동위원회",
+        "예산결산특별위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T06:55:33+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "3286f07c19053d58",
       "date": "2026-12-21",
       "start_time": "14:40",
@@ -12013,6 +12374,34 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-21T09:29:52+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "c73928bc01065649",
+      "date": "2026-12-21",
+      "start_time": "14:56",
+      "end_time": "",
+      "time_text": "14:56",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "현안 관련 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "서영교 의원(더불어민주당), 박주민 의원(더불어민주당)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "법제사법위원회",
+        "행정안전위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T06:55:33+09:00",
       "origin": "자동"
     },
     {
@@ -12083,6 +12472,59 @@
       "origin": "자동"
     },
     {
+      "id": "ea5c5eb02ed8b8e9",
+      "date": "2026-12-21",
+      "start_time": "15:17",
+      "end_time": "",
+      "time_text": "15:17",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "국민의힘 박성훈 의원(수석대변인) 브리핑",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "박성훈 의원(국민의힘)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "정무위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T06:55:33+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "5863e2af0ef481c3",
+      "date": "2026-12-21",
+      "start_time": "15:39",
+      "end_time": "",
+      "time_text": "15:39",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "박대출 의원 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "박대출 의원(국민의힘)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "정무위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T06:55:33+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "dbd1690e4bd4416d",
       "date": "2026-12-21",
       "start_time": "16:00",
@@ -12107,6 +12549,32 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-21T09:29:52+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "5a9c834ccbdc9e4a",
+      "date": "2026-12-21",
+      "start_time": "16:27",
+      "end_time": "",
+      "time_text": "16:27",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "현안 관련 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "김대식 의원(국민의힘) 외",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "외교통일위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T06:55:33+09:00",
       "origin": "자동"
     },
     {
