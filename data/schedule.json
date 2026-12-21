@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T09:11:01+09:00",
+  "updated_at": "2026-12-21T09:29:52+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -12471,6 +12471,33 @@
       "origin": "자동"
     },
     {
+      "id": "569e600bb0d9303c",
+      "date": "2026-12-21",
+      "start_time": "09:00",
+      "end_time": "",
+      "time_text": "09:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "최고위원회의",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 228호",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표",
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-21T09:29:52+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "03c9c6891877c619",
       "date": "2026-12-21",
       "start_time": "09:30",
@@ -12926,6 +12953,32 @@
       "origin": "자동"
     },
     {
+      "id": "957ff18957d6fbae",
+      "date": "2026-12-21",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "임이자 의원 등 주최 <‘청년 농업인, 농업의 미래를 말하다’ 연속 세미나 : 제1차 청년 농업인의 현실과 문제 진단>",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 의원회관 제1소회의실",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-21T09:29:52+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "e5c7014392a07e41",
       "date": "2026-12-21",
       "start_time": "10:00",
@@ -13149,6 +13202,59 @@
       "origin": "자동"
     },
     {
+      "id": "ed98f82c6015cd7b",
+      "date": "2026-12-21",
+      "start_time": "10:30",
+      "end_time": "",
+      "time_text": "10:30",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "‘대법원장 보복탄핵 즉시 기각 및 사법독립 수호’ 개혁신당 공동 기자회견 및 1인 시위",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "청와대 사랑채 앞(서울 종로구 효자동 139)",
+      "host": "국민의힘",
+      "attendees": [
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-21T09:29:52+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "6a0de498f529de44",
+      "date": "2026-12-21",
+      "start_time": "13:30",
+      "end_time": "",
+      "time_text": "13:30",
+      "type": "정당 주요일정",
+      "subtype": "더불어민주당",
+      "title": "아동복지 증진을 위한 성탄 맞이 시설 방문 및 관계자 간담회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "상록보육원(서울 관악구 남현길 63)",
+      "host": "더불어민주당",
+      "attendees": [
+        "당대표",
+        "원내대표"
+      ],
+      "url": "https://theminjoo.kr/main/sub/news/schedule.php",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-21T09:29:52+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "b1e3bf78abe83910",
       "date": "2026-12-21",
       "start_time": "14:00",
@@ -13175,6 +13281,58 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-16T15:28:36+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "1104aeb04cf3b784",
+      "date": "2026-12-21",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "조배숙 의원·국민의힘 정책위원회 주최 <‘수출 1조 달러 시대의 명암, 위기의 대한민국 중소기업’ 토론회>",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 의원회관 제3간담회의실",
+      "host": "국민의힘",
+      "attendees": [
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-21T09:29:52+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "67a692e3520f55d9",
+      "date": "2026-12-21",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "청년레드윙 연탄 봉사활동",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "전호리마을회관 인근(경기 김포시 고촌읍 전호로26번길 4)",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-21T09:29:52+09:00",
       "origin": "자동"
     },
     {
@@ -13360,6 +13518,32 @@
       "origin": "자동"
     },
     {
+      "id": "3286f07c19053d58",
+      "date": "2026-12-21",
+      "start_time": "14:40",
+      "end_time": "",
+      "time_text": "14:40",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "이종배 의원 등 주최 <국회수소경제포럼 ‘수소경제 이행 기본계획 추진 현황 점검 및 향후 방안 논의’ 간담회>",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 의원회관 제9간담회의실",
+      "host": "국민의힘",
+      "attendees": [
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-21T09:29:52+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "284007eab4d9674e",
       "date": "2026-12-21",
       "start_time": "15:00",
@@ -13424,6 +13608,59 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-11T10:11:09+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "dbd1690e4bd4416d",
+      "date": "2026-12-21",
+      "start_time": "16:00",
+      "end_time": "",
+      "time_text": "16:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "의원총회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 예결위회의장",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표",
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-21T09:29:52+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "e3af2f6d2205c24e",
+      "date": "2026-12-21",
+      "start_time": "17:00",
+      "end_time": "",
+      "time_text": "17:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "국민과 함께하는 ‘대법원장 보복탄핵 즉시 기각 및 사법독립 수호’ 팝업 캠페인",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "영등포역 앞",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-21T09:29:52+09:00",
       "origin": "자동"
     },
     {
