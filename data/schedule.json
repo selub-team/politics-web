@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:35:20+09:00",
+  "updated_at": "2026-12-22T14:11:10+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -13252,6 +13252,34 @@
       "origin": "자동"
     },
     {
+      "id": "640442b48e4ab8d8",
+      "date": "2026-12-22",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "가스·석유 통합, 진정한 국가경쟁력 강화를 위한 제언",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2간담회의실(202호)",
+      "host": "차규근 의원실, 공공운수노조, 에너지노동사회네트워크, 혁신더하기연구소",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261222&endDate=20261222&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797912609624.jpg"
+      ],
+      "related_committees": [
+        "산업통상자원중소벤처기업위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T14:11:10+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "006dc2fbe7350ee4",
       "date": "2026-12-22",
       "start_time": "14:00",
@@ -13333,6 +13361,34 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-22T09:34:16+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "b81a7eb6106004d6",
+      "date": "2026-12-22",
+      "start_time": "15:00",
+      "end_time": "17:00",
+      "time_text": "15:00~17:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "제2기 국회 대학생 입법추진단 정책 제안 발표회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 신관 제3세미나실",
+      "host": "권칠승 의원실, 한국대학총학생회공동포럼",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261222&endDate=20261222&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797912781807.jpg"
+      ],
+      "related_committees": [
+        "보건복지위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T14:11:10+09:00",
       "origin": "자동"
     },
     {
@@ -13421,6 +13477,38 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-19T11:30:15+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "82774f9dc8938e98",
+      "date": "2026-12-23",
+      "start_time": "10:00",
+      "end_time": "11:55",
+      "time_text": "10:00~11:55",
+      "type": "세미나",
+      "subtype": "",
+      "title": "제조 AX, 무엇을 믿고 도입할 것인가",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제4간담회의실(204호)",
+      "host": "권향엽·백혜련·장철민·오세희·임문영·정진욱·허성무 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261223&endDate=20261223&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797912941686.jpg"
+      ],
+      "related_committees": [
+        "산업통상자원중소벤처기업위원회",
+        "예산결산특별위원회",
+        "성평등가족위원회",
+        "정보위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T14:11:10+09:00",
       "origin": "자동"
     },
     {
