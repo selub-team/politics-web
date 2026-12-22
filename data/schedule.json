@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:35:37+09:00",
+  "updated_at": "2026-12-22T20:31:18+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -13392,6 +13392,30 @@
       "origin": "자동"
     },
     {
+      "id": "83a96db6fd5ffff0",
+      "date": "2026-12-22",
+      "start_time": "20:00",
+      "end_time": "",
+      "time_text": "20:00",
+      "type": "국회부의장",
+      "subtype": "",
+      "title": "본회의 사회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 제1회의장(본회의장)",
+      "host": "",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T20:31:18+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "anniv-2026-12-22-e4132413",
       "date": "2026-12-22",
       "start_time": "",
@@ -13437,6 +13461,30 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-22T17:31:19+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "b2ef8f5527e4fc0a",
+      "date": "2026-12-23",
+      "start_time": "05:00",
+      "end_time": "",
+      "time_text": "05:00",
+      "type": "국회부의장",
+      "subtype": "",
+      "title": "본회의 사회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 제1회의장(본회의장)",
+      "host": "",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T20:31:18+09:00",
       "origin": "자동"
     },
     {
