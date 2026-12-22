@@ -1,35 +1,6 @@
 {
-  "updated_at": "2026-12-22T09:04:33+09:00",
-  "failed_sources": [
-    {
-      "type": "본회의",
-      "last_success": "2026-12-22T08:41:42+09:00"
-    },
-    {
-      "type": "위원회",
-      "last_success": "2026-12-22T08:41:42+09:00"
-    },
-    {
-      "type": "국회의장",
-      "last_success": "2026-12-22T08:41:42+09:00"
-    },
-    {
-      "type": "국회부의장",
-      "last_success": "2026-12-22T08:41:42+09:00"
-    },
-    {
-      "type": "정당 주요일정",
-      "last_success": "2026-12-22T08:41:42+09:00"
-    },
-    {
-      "type": "기자회견",
-      "last_success": "2026-12-22T08:41:42+09:00"
-    },
-    {
-      "type": "세미나",
-      "last_success": "2026-12-22T08:41:42+09:00"
-    }
-  ],
+  "updated_at": "2026-12-22T09:34:16+09:00",
+  "failed_sources": [],
   "holidays": [
     {
       "date": "2026-01-01",
@@ -12670,6 +12641,32 @@
       "origin": "자동"
     },
     {
+      "id": "9591e79e51d83f52",
+      "date": "2026-12-22",
+      "start_time": "07:00",
+      "end_time": "",
+      "time_text": "07:00",
+      "type": "정당 주요일정",
+      "subtype": "더불어민주당",
+      "title": "[유튜브 생중계] '민티07' 출연",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "더불어민주당",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "https://theminjoo.kr/main/sub/news/schedule.php",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T09:34:16+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "ab33a41a6467c8b8",
       "date": "2026-12-22",
       "start_time": "07:30",
@@ -12695,6 +12692,58 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-18T11:11:06+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "f10c511b52660c75",
+      "date": "2026-12-22",
+      "start_time": "08:30",
+      "end_time": "",
+      "time_text": "08:30",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "현장 원내대책회의",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "지하철3호선 삼송역 6번 출구 앞(경기 고양시 덕양구 삼송로 194)",
+      "host": "국민의힘",
+      "attendees": [
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T09:34:16+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "e1e25a5c8205884c",
+      "date": "2026-12-22",
+      "start_time": "09:30",
+      "end_time": "",
+      "time_text": "09:30",
+      "type": "정당 주요일정",
+      "subtype": "더불어민주당",
+      "title": "원내대책회의",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 원내대표회의실",
+      "host": "더불어민주당",
+      "attendees": [
+        "원내대표"
+      ],
+      "url": "https://theminjoo.kr/main/sub/news/schedule.php",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T09:34:16+09:00",
       "origin": "자동"
     },
     {
@@ -12794,6 +12843,32 @@
       "changes": [],
       "changed_at": "",
       "added_at": "",
+      "origin": "자동"
+    },
+    {
+      "id": "a5bdf4138010aef7",
+      "date": "2026-12-22",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "국민의힘 맘(Mom)편한특별위원회 주최 ‘차별·혐오금지교육 제도화의 법적·교육적 쟁점과 향후 정책 과제’ 토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 의원회관 제1간담회의실",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T09:34:16+09:00",
       "origin": "자동"
     },
     {
@@ -13009,6 +13084,59 @@
       "origin": "자동"
     },
     {
+      "id": "80f31e77b952f886",
+      "date": "2026-12-22",
+      "start_time": "13:00",
+      "end_time": "",
+      "time_text": "13:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "발전공기업 통합본사 충남 유치 결의대회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 앞 계단",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T09:34:16+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "e81e975b185b20ce",
+      "date": "2026-12-22",
+      "start_time": "13:00",
+      "end_time": "",
+      "time_text": "13:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "의원총회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 예결위회의장",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표",
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T09:34:16+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "541d56b1ee65f580",
       "date": "2026-12-22",
       "start_time": "14:00",
@@ -13145,6 +13273,32 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-17T08:11:01+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "5524033d171b2c38",
+      "date": "2026-12-22",
+      "start_time": "14:30",
+      "end_time": "",
+      "time_text": "14:30",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "서울시당 광역·기초의원 워크숍",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회도서관 대강당",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T09:34:16+09:00",
       "origin": "자동"
     },
     {
