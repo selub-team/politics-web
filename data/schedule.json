@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:25:32+09:00",
+  "updated_at": "2026-12-23T10:11:06+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -11970,6 +11970,35 @@
       "origin": "자동"
     },
     {
+      "id": "7d4c07b62dc66500",
+      "date": "2026-12-23",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "지역주택조합 제도 개선과 주택법령 개정 과제",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제8간담회의실(211호)",
+      "host": "복기왕·민병덕 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261223&endDate=20261223&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797986949246.png"
+      ],
+      "related_committees": [
+        "국토교통위원회",
+        "정무위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-23T10:11:06+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "60615f31e50addc9",
       "date": "2026-12-23",
       "start_time": "10:30",
@@ -12407,9 +12436,7 @@
       "host": "김윤·정태호·맹성규·박정·백혜련·서삼석·소병훈·송기헌·어기구·조승래·김현·이수진·임호선·김성원·김선민·백선희 의원실",
       "attendees": [],
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261224&endDate=20261224&searchGubun=search",
-      "attachments": [
-        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797906820315.jpg"
-      ],
+      "attachments": [],
       "related_committees": [
         "국회운영위원회",
         "보건복지위원회",
@@ -12428,6 +12455,36 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-22T12:11:09+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "015ae7c48be55836",
+      "date": "2026-12-24",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "time_text": "14:00~16:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "독도의 생명, 함께 지키는 미래",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2소회의실",
+      "host": "이건태·김정호·박정·안호영·김주영·곽상언·박해철·이건태 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261224&endDate=20261224&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797987111229.jpg"
+      ],
+      "related_committees": [
+        "기후에너지환경노동위원회",
+        "예산결산특별위원회",
+        "성평등가족위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-23T10:11:06+09:00",
       "origin": "자동"
     },
     {
@@ -12571,6 +12628,35 @@
       "origin": "자동"
     },
     {
+      "id": "e89dbf3dfcdb2598",
+      "date": "2026-12-29",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "게임산업의 미래, 현장의 목소리를 듣겠습니다!",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제4간담회의실(204호)",
+      "host": "김승수 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261229&endDate=20261229&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797986729045.jpg"
+      ],
+      "related_committees": [
+        "국회운영위원회",
+        "문화체육관광위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-23T10:11:06+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "0ec90a2f4fecca85",
       "date": "2026-12-29",
       "start_time": "14:00",
@@ -12592,6 +12678,34 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-22T10:31:14+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "c597df2b4b908b79",
+      "date": "2026-12-29",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "문화예술강국 실천 세미나 및 제33회 전국예술대회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2소회의실",
+      "host": "김기표 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261229&endDate=20261229&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797986832048.jpg"
+      ],
+      "related_committees": [
+        "법제사법위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-23T10:11:06+09:00",
       "origin": "자동"
     },
     {
