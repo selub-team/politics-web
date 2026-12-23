@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:11:01+09:00",
+  "updated_at": "2026-12-23T19:41:06+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -12389,6 +12389,30 @@
       "changes": [],
       "changed_at": "",
       "added_at": "",
+      "origin": "자동"
+    },
+    {
+      "id": "f02efadaf6782c00",
+      "date": "2026-12-24",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "국회의장",
+      "subtype": "",
+      "title": "국회어린이집 격려 방문",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회제3어린이집",
+      "host": "",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-23T19:41:06+09:00",
       "origin": "자동"
     },
     {
