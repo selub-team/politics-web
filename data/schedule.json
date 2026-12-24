@@ -1,35 +1,6 @@
 {
-  "updated_at": "2026-12-24T14:44:46+09:00",
-  "failed_sources": [
-    {
-      "type": "본회의",
-      "last_success": "2026-12-24T14:21:01+09:00"
-    },
-    {
-      "type": "위원회",
-      "last_success": "2026-12-24T14:21:01+09:00"
-    },
-    {
-      "type": "국회의장",
-      "last_success": "2026-12-24T14:21:01+09:00"
-    },
-    {
-      "type": "국회부의장",
-      "last_success": "2026-12-24T14:21:01+09:00"
-    },
-    {
-      "type": "정당 주요일정",
-      "last_success": "2026-12-24T14:21:01+09:00"
-    },
-    {
-      "type": "기자회견",
-      "last_success": "2026-12-24T14:21:01+09:00"
-    },
-    {
-      "type": "세미나",
-      "last_success": "2026-12-24T14:21:01+09:00"
-    }
-  ],
+  "updated_at": "2026-12-24T14:45:45+09:00",
+  "failed_sources": [],
   "holidays": [
     {
       "date": "2026-01-01",
@@ -11785,6 +11756,58 @@
       "origin": "자동"
     },
     {
+      "id": "2ca6c70f0e35215a",
+      "date": "2026-12-24",
+      "start_time": "07:40",
+      "end_time": "",
+      "time_text": "07:40",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "대법원장 탄핵 규탄 서울 360°법치수호 투쟁",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "창동역 1번 출구",
+      "host": "국민의힘",
+      "attendees": [
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-24T14:45:45+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "9ff7aadbb5af2d1d",
+      "date": "2026-12-24",
+      "start_time": "09:00",
+      "end_time": "",
+      "time_text": "09:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "국민과 함께 사법독립 수호 현장 최고위원회의",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "공주 산성시장문화공원(충남 공주시 풍물거리길 32)",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-24T14:45:45+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "f02efadaf6782c00",
       "date": "2026-12-24",
       "start_time": "10:00",
@@ -11931,6 +11954,32 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-15T09:11:09+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "bc5bb788b3fcda0a",
+      "date": "2026-12-24",
+      "start_time": "",
+      "end_time": "",
+      "time_text": "직후",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "대법원장 탄핵기각! 삼권분립과 민주주의 수호를 위한 청년행진",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "공주 산성시장→천안역",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-24T14:45:45+09:00",
       "origin": "자동"
     },
     {
