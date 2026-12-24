@@ -1,35 +1,6 @@
 {
-  "updated_at": "2026-12-24T23:54:33+09:00",
-  "failed_sources": [
-    {
-      "type": "본회의",
-      "last_success": "2026-12-24T23:31:20+09:00"
-    },
-    {
-      "type": "위원회",
-      "last_success": "2026-12-24T23:31:20+09:00"
-    },
-    {
-      "type": "국회의장",
-      "last_success": "2026-12-24T23:31:20+09:00"
-    },
-    {
-      "type": "국회부의장",
-      "last_success": "2026-12-24T23:31:20+09:00"
-    },
-    {
-      "type": "정당 주요일정",
-      "last_success": "2026-12-24T23:31:20+09:00"
-    },
-    {
-      "type": "기자회견",
-      "last_success": "2026-12-24T23:31:20+09:00"
-    },
-    {
-      "type": "세미나",
-      "last_success": "2026-12-24T23:31:20+09:00"
-    }
-  ],
+  "updated_at": "2026-12-25T00:33:19+09:00",
+  "failed_sources": [],
   "events": [
     {
       "id": "fa3c988dbfffb2c5",
@@ -22397,6 +22368,233 @@
       "changes": [],
       "changed_at": "",
       "added_at": "",
+      "origin": "자동"
+    },
+    {
+      "id": "2ca6c70f0e35215a",
+      "date": "2026-12-24",
+      "start_time": "07:40",
+      "end_time": "",
+      "time_text": "07:40",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "대법원장 탄핵 규탄 서울 360°법치수호 투쟁",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "창동역 1번 출구",
+      "host": "국민의힘",
+      "attendees": [
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-24T14:45:45+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "9ff7aadbb5af2d1d",
+      "date": "2026-12-24",
+      "start_time": "09:00",
+      "end_time": "",
+      "time_text": "09:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "국민과 함께 사법독립 수호 현장 최고위원회의",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "공주 산성시장문화공원(충남 공주시 풍물거리길 32)",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-24T14:45:45+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "f02efadaf6782c00",
+      "date": "2026-12-24",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "국회의장",
+      "subtype": "",
+      "title": "국회어린이집 격려 방문",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회제3어린이집",
+      "host": "",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-23T19:41:06+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "8ab933155ba9c655",
+      "date": "2026-12-24",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "왜? 미국인가",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제4간담회의실(204호)",
+      "host": "김건 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261224&endDate=20261224&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797209885203.jpg"
+      ],
+      "related_committees": [
+        "외교통일위원회",
+        "성평등가족위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-14T10:11:23+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "d1e15e8fc99564c1",
+      "date": "2026-12-24",
+      "start_time": "10:00",
+      "end_time": "11:30",
+      "time_text": "10:00~11:30",
+      "type": "세미나",
+      "subtype": "",
+      "title": "희귀난치성질환 환우와 동행하는 의원모임 출범식",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제9간담회의실(212호)",
+      "host": "김윤·정태호·맹성규·박정·백혜련·서삼석·소병훈·송기헌·어기구·조승래·김현·이수진·임호선·김성원·김선민·백선희 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261224&endDate=20261224&searchGubun=search",
+      "attachments": [],
+      "related_committees": [
+        "국회운영위원회",
+        "보건복지위원회",
+        "재정경제기획위원회",
+        "예산결산특별위원회",
+        "외교통일위원회",
+        "기후에너지환경노동위원회",
+        "산업통상자원중소벤처기업위원회",
+        "성평등가족위원회",
+        "정보위원회",
+        "농림축산식품해양수산위원회",
+        "과학기술정보방송통신위원회",
+        "행정안전위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-22T12:11:09+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "015ae7c48be55836",
+      "date": "2026-12-24",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "time_text": "14:00~16:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "독도의 생명, 함께 지키는 미래",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2소회의실",
+      "host": "이건태·김정호·박정·안호영·김주영·곽상언·박해철·이건태 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261224&endDate=20261224&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797987111229.jpg"
+      ],
+      "related_committees": [
+        "기후에너지환경노동위원회",
+        "예산결산특별위원회",
+        "성평등가족위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-23T10:11:06+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "ada9449a6130abed",
+      "date": "2026-12-24",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "미래차 후방산업의 대전환, 기술과 제도의 길을 찾다",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제1소회의실",
+      "host": "황운하·장종태 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261224&endDate=20261224&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1797292101621.jpg"
+      ],
+      "related_committees": [
+        "국토교통위원회",
+        "국회운영위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-15T09:11:09+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "bc5bb788b3fcda0a",
+      "date": "2026-12-24",
+      "start_time": "",
+      "end_time": "",
+      "time_text": "직후",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "대법원장 탄핵기각! 삼권분립과 민주주의 수호를 위한 청년행진",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "공주 산성시장→천안역",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-24T14:45:45+09:00",
       "origin": "자동"
     }
   ]
