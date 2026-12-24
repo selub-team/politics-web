@@ -1,35 +1,6 @@
 {
-  "updated_at": "2026-12-24T10:04:37+09:00",
-  "failed_sources": [
-    {
-      "type": "본회의",
-      "last_success": "2026-12-24T09:41:11+09:00"
-    },
-    {
-      "type": "위원회",
-      "last_success": "2026-12-24T09:41:11+09:00"
-    },
-    {
-      "type": "국회의장",
-      "last_success": "2026-12-24T09:41:11+09:00"
-    },
-    {
-      "type": "국회부의장",
-      "last_success": "2026-12-24T09:41:11+09:00"
-    },
-    {
-      "type": "정당 주요일정",
-      "last_success": "2026-12-24T09:41:11+09:00"
-    },
-    {
-      "type": "기자회견",
-      "last_success": "2026-12-24T09:41:11+09:00"
-    },
-    {
-      "type": "세미나",
-      "last_success": "2026-12-24T09:41:11+09:00"
-    }
-  ],
+  "updated_at": "2026-12-24T10:05:31+09:00",
+  "failed_sources": [],
   "holidays": [
     {
       "date": "2026-01-01",
@@ -12090,6 +12061,41 @@
       "origin": "자동"
     },
     {
+      "id": "bfe97a412b3bf06d",
+      "date": "2026-12-28",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "글로벌 빅테크 기업의 조세회피 대응을 위한 국회 정책 세미나",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제8간담회의실(211호)",
+      "host": "박희승·정성호·김태년·이광재·김승원·박상혁·오세희·이훈기·이주희 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261228&endDate=20261228&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798074066934.png"
+      ],
+      "related_committees": [
+        "산업통상자원중소벤처기업위원회",
+        "재정경제기획위원회",
+        "특별위원회",
+        "예산결산특별위원회",
+        "정무위원회",
+        "과학기술정보방송통신위원회",
+        "국회운영위원회",
+        "성평등가족위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-24T10:05:31+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "a9704a93f2c9ba72",
       "date": "2026-12-28",
       "start_time": "14:00",
@@ -12340,6 +12346,45 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-22T12:11:09+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "b1947b621c09f6ad",
+      "date": "2026-12-31",
+      "start_time": "15:00",
+      "end_time": "17:30",
+      "time_text": "15:00~17:30",
+      "type": "세미나",
+      "subtype": "",
+      "title": "국가 희귀질환 진단·치료 컨트롤타워 구축, 어떻게 할 것인가?",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 신관 제3세미나실",
+      "host": "김윤·정태호·맹성규·박정·백혜련·서삼석·소병훈·송기헌·어기구·조승래·김현·이수진·임호선·김성원·김선민·백선희 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261231&endDate=20261231&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798073833358.png"
+      ],
+      "related_committees": [
+        "국회운영위원회",
+        "보건복지위원회",
+        "재정경제기획위원회",
+        "예산결산특별위원회",
+        "외교통일위원회",
+        "기후에너지환경노동위원회",
+        "산업통상자원중소벤처기업위원회",
+        "성평등가족위원회",
+        "정보위원회",
+        "농림축산식품해양수산위원회",
+        "과학기술정보방송통신위원회",
+        "행정안전위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-24T10:05:31+09:00",
       "origin": "자동"
     },
     {
