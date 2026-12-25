@@ -1,101 +1,73 @@
 {
-  "week": "2026-12-21 ~ 2026-12-27",
-  "generated_at": "2026-12-24T06:36:18+09:00",
+  "week": "2026-12-28 ~ 2027-01-03",
+  "generated_at": "2026-12-26T06:34:45+09:00",
   "label": "AI 예측",
   "issues": [
     {
       "rank": 1,
-      "title": "조희대 탄핵소추 취소 추진과 대학가 규탄 확산",
-      "summary": "국민의힘은 12/23 탄핵소추 취소 결의안을 제출할 방침을 밝혔고, 여당은 철회론에 당내 단일대오를 강조했다. 12/26 동국대의 탄핵 규탄 여부 결정이 여야의 대응을 다시 부각할 계기가 될 전망이다.",
+      "title": "조희대 탄핵심판 속도와 국회 취소 결의안 공방",
+      "summary": "탄핵소추단은 헌법재판소에 주 2~3회 집중심리를 요청했고, 정점식은 탄핵 취소 결의안의 본회의 상정을 요구했다. 12/28 대학가의 탄핵 규탄 총회와 12/29 본회의를 계기로 심리 속도와 소추 철회를 둘러싼 공방이 이어질 전망이다.",
       "related_events": [],
       "sources": [
         {
-          "title": "與, 일각서 '조희대 탄핵 철회' 주장에 \"당내 단일대오\" 강조",
-          "url": "https://www.newsis.com/view/NISX20261223_0003921034"
+          "title": "탄핵소추단 “주 2∼3회 집중심리 필요”…헌재에 속도전 주문",
+          "url": "https://www.segye.com/newsView/20261225502545"
         },
         {
-          "title": "국힘, 본회의 상정 일몰법안 8건 필리버스터 방침… 曺 탄핵소추 취소 결의안도 오늘 제출",
-          "url": "https://www.newscj.com/news/articleView.html?idxno=3459893"
+          "title": "정점식 “탄핵 취소 결의안 본회의 상정하라… 여야 합의로 철회해야”",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/24/QRIOJEEA55EFZIKVWJQFTJ4P7Q/"
         },
         {
-          "title": "동국대도 26일 '曺 탄핵 규탄' 결정…세종대는 28일 학생총회 소집",
-          "url": "https://www.newsis.com/view/NISX20261222_0003920188"
+          "title": "경북대·전북대, 28일 ‘대법원장 탄핵 규탄’ 학생 총회 소집",
+          "url": "https://www.chosun.com/national/national_general/2026/12/21/JF4YHSHWBVAZFBERXLVBYR73RM/"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "일몰법안 8건 필리버스터 방침과 본회의 처리",
-      "summary": "국민의힘은 12/22 본회의에서 필리버스터에 돌입한 데 이어 12/23 본회의 상정 일몰법안 8건 모두에 필리버스터를 하겠다는 방침을 밝혔다. 한병도가 국민의힘의 본회의 대응을 비판한 가운데, 법안별 토론과 처리 일정이 쟁점이 될 전망이다.",
+      "title": "예금자보호법·지방세법 등 일몰법안 연내 처리",
+      "summary": "탄핵 대치 속에 예금자보호법·지방세법 등 일몰법안 8건의 연장 여부가 불투명하다. 여당이 민생법안 처리 협조를 요청한 가운데, 12/29 본회의에서 일몰법안이 상정·처리될지가 연말 쟁점이 될 전망이다.",
       "related_events": [],
       "sources": [
         {
-          "title": "국힘, 본회의 상정 일몰법안 8건 필리버스터 방침… 曺 탄핵소추 취소 결의안도 오늘 제출",
-          "url": "https://www.newscj.com/news/articleView.html?idxno=3459893"
+          "title": "여야 ‘조희대 탄핵’ 대치에… 예금자보호법-지방세법 등 8개 일몰법안 연장 불투명",
+          "url": "https://www.donga.com/news/Politics/article/all/20261225/135264873/2"
         },
         {
-          "title": "한병도 \"국힘, 본회의장 욕설 사죄해야…정쟁 위해 국민 삶 볼모로 잡아\"",
-          "url": "https://www.newsis.com/view/NISX20261223_0003920679"
+          "title": "與 \"오는 29일 본회의 개최…국힘, 민생법안 등 처리 협조해야\"",
+          "url": "https://www.newsis.com/view/NISX20261224_0003922685"
         },
         {
-          "title": "국민의힘 필리버스터 돌입…한준호 등장에 \"거짓말 장관\"",
-          "url": "https://www.pressian.com/pages/articles/2026122216204420599&ref=rss"
+          "title": "국회 ‘탄핵 대치’에 예금자보험법 등 연내 처리 무산 우려",
+          "url": "https://www.donga.com/news/Politics/article/all/20261224/135262872/1"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "공공기관 174곳 지방 이전과 한은 관련법 쟁점",
-      "summary": "12/23 발표된 공공기관 174곳 지방 이전 대상에는 한국은행의 세종 이전이 포함됐다. 총리는 관계부처 협의와 관련법 개정에 대한 국회의 협력을 요청했고, 한국은행 노조는 이전에 반발해 이전 방식과 법 개정 범위가 쟁점이 될 전망이다.",
+      "title": "공개 최고위 대신 청년 일자리 연석회의 개최",
+      "summary": "여당은 공개 최고위 대신 당·정·청년이 참여하는 청년 일자리 연석회의를 열기로 했다. 회의에서 어떤 일자리 과제가 제기되고 당정이 어떻게 답할지가 관심을 모을 전망이다.",
       "related_events": [],
       "sources": [
         {
-          "title": "한은 노조 “중앙은행 욕보였다, 꼼수 정부와 전면전”…세종이전 반발",
-          "url": "https://www.donga.com/news/Economy/article/all/20261223/135253706/1"
+          "title": "당정, 28일 청년연석회의 개최…최고위 대신 청년 일자리 논의",
+          "url": "https://www.donga.com/news/Politics/article/all/20261224/135263528/1"
         },
         {
-          "title": "韓총리 \"한은 이전, 기관 상황 따라 관계부처와 협의 추진…관련법 개정 초당적 협력 요청\"",
-          "url": "https://www.newsis.com/view/NISX20261223_0003920723"
-        },
-        {
-          "title": "한은 세종, 농협 전북 간다…공공기관 174곳 지방 이전",
-          "url": "https://www.donga.com/news/Politics/article/all/20261223/135252942/1"
+          "title": "與, 28일 공개 최고위 대신 '청년 일자리 당·정·청년 연석회의' 개최",
+          "url": "https://www.newsis.com/view/NISX20261224_0003923289"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "한동훈 제명 가처분 심문과 국민의힘 내홍",
-      "summary": "장동혁은 12/23 한동훈 제명 가처분 심문에 출석했고, 가처분이 인용돼도 재징계하겠다는 입장을 밝혔다. 가처분 결과와 별개로 제명 문제를 둘러싼 당내 갈등이 이어질 전망이다.",
+      "title": "새해 하이브리드 감면 종료·전기차 세제 혜택 축소",
+      "summary": "새해부터 하이브리드차 세금 감면이 끝나고 전기차 세제 혜택도 줄어든다. 변경 시점이 대상 주간에 들어 있어 차종별 적용 기준을 묻는 문의가 늘어날 전망이다.",
       "related_events": [],
       "sources": [
         {
-          "title": "“인용돼도 또 징계” 천명한 장동혁…출구 닫고 ‘한동훈 제명’ 가처분 심문 출석",
-          "url": "https://www.sisajournal.com/news/articleView.html?idxno=398507"
-        },
-        {
-          "title": "장동혁·한동훈 2차 징계대전 본격화…오늘 가처분 심문에 장동혁 직접 변론",
-          "url": "https://www.khan.co.kr/article/202612230727001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "최민희 당원권 정지 이후 민주당 내 갈등",
-      "summary": "최민희의 당원권 정지 2년이 확정된 뒤 징계를 둘러싼 법적 다툼이 보도됐고, 12/23 징계 후 첫 최고위원회의에서는 친청계가 반발했다. 징계의 적정성과 지도부 대응을 둘러싼 당내 논쟁이 이어질 전망이다.",
-      "related_events": [],
-      "sources": [
-        {
-          "title": "친청계, 최민희 징계 후 첫 최고위서…\"다음은 정청래인가\" \"정치적 사형 선고\" 반발",
-          "url": "https://www.newsis.com/view/NISX20261223_0003920733"
-        },
-        {
-          "title": "‘최민희 징계’ 법정 다툼으로…與, 내부 갈등 확산 양상",
-          "url": "https://www.donga.com/news/Politics/article/all/20261222/135246768/1"
-        },
-        {
-          "title": "최민희 ‘당원권 정지 2년’ 확정…당 내홍 재점화",
-          "url": "https://www.khan.co.kr/article/202612212115025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+          "title": "하이브리드 감면 끝, 전기차도 깎인다…친환경차 ‘세제 혜택’ 새해부터 뚝",
+          "url": "https://www.khan.co.kr/article/202612250600001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
         }
       ]
     }
