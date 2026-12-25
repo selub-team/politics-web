@@ -1,11 +1,6 @@
 {
-  "updated_at": "2026-12-25T17:05:22+09:00",
-  "failed_sources": [
-    {
-      "type": "세미나",
-      "last_success": "2026-12-25T16:49:46+09:00"
-    }
-  ],
+  "updated_at": "2026-12-25T17:11:09+09:00",
+  "failed_sources": [],
   "events": [
     {
       "id": "fa3c988dbfffb2c5",
