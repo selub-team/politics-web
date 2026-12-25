@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:35:20+09:00",
+  "updated_at": "2026-12-26T00:24:04+09:00",
   "failed_sources": [],
   "events": [
     {
@@ -23053,6 +23053,30 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-24T14:45:45+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "anniv-2026-12-25-e41fe5d4",
+      "date": "2026-12-25",
+      "start_time": "",
+      "end_time": "",
+      "time_text": "",
+      "type": "기념일",
+      "subtype": "정부 기념일",
+      "title": "성탄절",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "",
       "origin": "자동"
     }
   ]
