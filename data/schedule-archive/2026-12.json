@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:53:29+09:00",
+  "updated_at": "2026-12-28T00:20:07+09:00",
   "failed_sources": [],
   "events": [
     {
@@ -23064,6 +23064,30 @@
       "type": "기념일",
       "subtype": "정부 기념일",
       "title": "성탄절",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "",
+      "origin": "자동"
+    },
+    {
+      "id": "anniv-2026-12-27-412ba8c1",
+      "date": "2026-12-27",
+      "start_time": "",
+      "end_time": "",
+      "time_text": "",
+      "type": "기념일",
+      "subtype": "정부 기념일",
+      "title": "원자력 안전 및 진흥의 날",
       "committee": "",
       "special_committee": "",
       "agenda": [],
