@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T06:55:38+09:00",
+  "updated_at": "2026-12-29T08:43:48+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -10438,6 +10438,30 @@
       "changes": [],
       "changed_at": "",
       "added_at": "",
+      "origin": "자동"
+    },
+    {
+      "id": "94293086f9d2d1e7",
+      "date": "2027-01-04",
+      "start_time": "20:00",
+      "end_time": "",
+      "time_text": "20:00",
+      "type": "국회부의장",
+      "subtype": "",
+      "title": "남인순 국회부의장 직속 K-정치개혁자문위원회 청년·여성 정치참여분과 연속토론회(4회차)",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 의원회관 제1간담회의실",
+      "host": "",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-29T08:43:48+09:00",
       "origin": "자동"
     },
     {
