@@ -1,35 +1,6 @@
 {
-  "updated_at": "2026-12-28T17:04:31+09:00",
-  "failed_sources": [
-    {
-      "type": "본회의",
-      "last_success": "2026-12-28T16:45:32+09:00"
-    },
-    {
-      "type": "위원회",
-      "last_success": "2026-12-28T16:45:32+09:00"
-    },
-    {
-      "type": "국회의장",
-      "last_success": "2026-12-28T16:45:32+09:00"
-    },
-    {
-      "type": "국회부의장",
-      "last_success": "2026-12-28T16:45:32+09:00"
-    },
-    {
-      "type": "정당 주요일정",
-      "last_success": "2026-12-28T16:45:32+09:00"
-    },
-    {
-      "type": "기자회견",
-      "last_success": "2026-12-28T16:45:32+09:00"
-    },
-    {
-      "type": "세미나",
-      "last_success": "2026-12-28T16:45:32+09:00"
-    }
-  ],
+  "updated_at": "2026-12-28T17:05:23+09:00",
+  "failed_sources": [],
   "holidays": [
     {
       "date": "2026-01-01",
@@ -9968,6 +9939,38 @@
       "origin": "자동"
     },
     {
+      "id": "7ddd5703a247ebfb",
+      "date": "2026-12-28",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "대한 축구협회 개혁을 위한 국민 토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2소회의실",
+      "host": "김재원·조계원·김용태·천하람 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261228&endDate=20261228&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798443832341.jpg"
+      ],
+      "related_committees": [
+        "문화체육관광위원회",
+        "농림축산식품해양수산위원회",
+        "특별위원회",
+        "국방위원회",
+        "국회운영위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-28T17:05:23+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "c0dc189612622c6d",
       "date": "2026-12-28",
       "start_time": "10:00",
@@ -10013,7 +10016,7 @@
       "attendees": [],
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261228&endDate=20261228&searchGubun=search",
       "attachments": [
-        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798070425069.png"
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798443974133.png"
       ],
       "related_committees": [
         "정무위원회"
@@ -10154,6 +10157,41 @@
       "origin": "자동"
     },
     {
+      "id": "86bf8a2262112a1d",
+      "date": "2026-12-28",
+      "start_time": "14:00",
+      "end_time": "17:00",
+      "time_text": "14:00~17:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "공영방송을 국민의 품으로: KBS·YTN·TBS 정상화를 위한 입법 과제",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2간담회의실(202호)",
+      "host": "김현·노종면·이정헌·신장식·최민희·김우영·이준석·이훈기·전현희·차지호 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261228&endDate=20261228&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798443526685.png"
+      ],
+      "related_committees": [
+        "과학기술정보방송통신위원회",
+        "예산결산특별위원회",
+        "문화체육관광위원회",
+        "국회운영위원회",
+        "농림축산식품해양수산위원회",
+        "재정경제기획위원회",
+        "정무위원회",
+        "외교통일위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-28T17:05:23+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "bfe97a412b3bf06d",
       "date": "2026-12-28",
       "start_time": "14:00",
@@ -10186,6 +10224,35 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-24T10:05:31+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "a6bc4e5ca502453c",
+      "date": "2026-12-28",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "time_text": "14:00~16:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "세대전환을 위한 청년농 정책 방향",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2소회의실",
+      "host": "임미애·윤준병·김성범·문금주·임미애·신장식 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261228&endDate=20261228&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798443680168.jpg"
+      ],
+      "related_committees": [
+        "국회운영위원회",
+        "농림축산식품해양수산위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-28T17:05:23+09:00",
       "origin": "자동"
     },
     {
@@ -10595,6 +10662,38 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-22T10:31:14+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "0e7791b9da83a9e1",
+      "date": "2026-12-29",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "구급 현장에서 국민의 생명을 지키기위한 긴급 토론회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제5간담회의실(208호)",
+      "host": "김윤·이수근·이소희·김영배·임호선·이광희·박정현 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261229&endDate=20261229&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798443168784.png"
+      ],
+      "related_committees": [
+        "국회운영위원회",
+        "보건복지위원회",
+        "행정안전위원회",
+        "예산결산특별위원회",
+        "성평등가족위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-28T17:05:23+09:00",
       "origin": "자동"
     },
     {
