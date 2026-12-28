@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:14:08+09:00",
+  "updated_at": "2026-12-28T10:41:12+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -9807,6 +9807,58 @@
       "origin": "자동"
     },
     {
+      "id": "8a211a0978fa2c95",
+      "date": "2026-12-28",
+      "start_time": "07:30",
+      "end_time": "",
+      "time_text": "07:30",
+      "type": "정당 주요일정",
+      "subtype": "더불어민주당",
+      "title": "MBC 라디오 <김종배의 시선집중> 출연",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "더불어민주당",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "https://theminjoo.kr/main/sub/news/schedule.php",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-28T10:41:12+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "5ab8a88171b1caff",
+      "date": "2026-12-28",
+      "start_time": "07:40",
+      "end_time": "",
+      "time_text": "07:40",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "대법원장 탄핵 규탄 서울 360도 법치수호 투쟁",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "성수역 3번 출구",
+      "host": "국민의힘",
+      "attendees": [
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-28T10:41:12+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "c773aa4c5b9bd108",
       "date": "2026-12-28",
       "start_time": "09:00",
@@ -9828,6 +9880,33 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-28T08:09:51+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "1bb5b762e3408eaf",
+      "date": "2026-12-28",
+      "start_time": "09:00",
+      "end_time": "",
+      "time_text": "09:00",
+      "type": "정당 주요일정",
+      "subtype": "더불어민주당",
+      "title": "청년 일자리 정책 당·정·청년 연석회의",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 의원회관 306호",
+      "host": "더불어민주당",
+      "attendees": [
+        "당대표",
+        "원내대표"
+      ],
+      "url": "https://theminjoo.kr/main/sub/news/schedule.php",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-28T10:41:12+09:00",
       "origin": "자동"
     },
     {
@@ -9917,6 +9996,32 @@
       "origin": "자동"
     },
     {
+      "id": "2c266364154ae51c",
+      "date": "2026-12-28",
+      "start_time": "11:00",
+      "end_time": "",
+      "time_text": "11:00",
+      "type": "정당 주요일정",
+      "subtype": "더불어민주당",
+      "title": "사회복지특별위원회 출범식",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 당대표회의실",
+      "host": "더불어민주당",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "https://theminjoo.kr/main/sub/news/schedule.php",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-28T10:41:12+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "c161f08909fda9aa",
       "date": "2026-12-28",
       "start_time": "14:00",
@@ -9938,6 +10043,85 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-28T08:09:51+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "27bd3ad1d26c5251",
+      "date": "2026-12-28",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "「대법원장 탄핵기각! 삼권분립과 민주주의 수호를 위한 청년행진」 대국민 보고대회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 앞 계단",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표",
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-28T10:41:12+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "35d61f1994c2b87a",
+      "date": "2026-12-28",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "정당 주요일정",
+      "subtype": "더불어민주당",
+      "title": "제28회 백봉신사상 시상식",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 국회접견실 316-1호",
+      "host": "더불어민주당",
+      "attendees": [
+        "원내대표"
+      ],
+      "url": "https://theminjoo.kr/main/sub/news/schedule.php",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-28T10:41:12+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "a0ed1b5c06222c17",
+      "date": "2026-12-28",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "정당 주요일정",
+      "subtype": "더불어민주당",
+      "title": "참좋은지방정부위원회 발대식",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회도서관 대강당",
+      "host": "더불어민주당",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "https://theminjoo.kr/main/sub/news/schedule.php",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-28T10:41:12+09:00",
       "origin": "자동"
     },
     {
@@ -10103,6 +10287,59 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-23T11:40:05+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "50a19e211e10fd11",
+      "date": "2026-12-28",
+      "start_time": "16:00",
+      "end_time": "",
+      "time_text": "16:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "의원총회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 예결위회의장",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표",
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-28T10:41:12+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "969642f3571ceefd",
+      "date": "2026-12-28",
+      "start_time": "",
+      "end_time": "",
+      "time_text": "계속",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "대법원장 탄핵기각! 삼권분립과 민주주의 수호를 위한 청년행진",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "광명 철산역 → 서울 여의도공원",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-28T10:41:12+09:00",
       "origin": "자동"
     },
     {
