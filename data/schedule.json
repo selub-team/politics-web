@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:49:48+09:00",
+  "updated_at": "2026-12-28T14:11:07+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -10448,6 +10448,37 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-23T10:11:06+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "9410260355dc3597",
+      "date": "2026-12-29",
+      "start_time": "10:00",
+      "end_time": "12:00",
+      "time_text": "10:00~12:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "대한민국 섬유패션산업, 대전환과 미래 정책세미나",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2소회의실",
+      "host": "곽상언·송재봉 의원실, (재)섬유패션정책연구원",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261229&endDate=20261229&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798433411469.png"
+      ],
+      "related_committees": [
+        "기후에너지환경노동위원회",
+        "성평등가족위원회",
+        "산업통상자원중소벤처기업위원회",
+        "예산결산특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-28T14:11:07+09:00",
       "origin": "자동"
     },
     {
