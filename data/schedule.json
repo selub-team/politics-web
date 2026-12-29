@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:54:44+09:00",
+  "updated_at": "2026-12-29T18:11:11+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -10633,6 +10633,30 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-29T17:54:44+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "a88d2571dcbe6efd",
+      "date": "2026-12-31",
+      "start_time": "11:00",
+      "end_time": "",
+      "time_text": "11:00",
+      "type": "국회부의장",
+      "subtype": "",
+      "title": "본회의 사회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 제1회의장(본회의장)",
+      "host": "",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-29T18:11:11+09:00",
       "origin": "자동"
     },
     {
