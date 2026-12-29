@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:11:08+09:00",
+  "updated_at": "2026-12-29T10:11:10+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -10435,10 +10435,12 @@
       "special_committee": "",
       "agenda": [],
       "location": "의원회관 신관 제3세미나실",
-      "host": "김윤·정태호·맹성규·박정·백혜련·서삼석·소병훈·송기헌·어기구·조승래·김현·이수진·임호선·김성원·김선민·백선희 의원실",
+      "host": "김윤·정태호·맹성규·박정·백혜련·서삼석·소병훈·송기헌·어기구·조승래·김현·이수진·임호선·김성원·김선민·백선희 의원실 등",
       "attendees": [],
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261231&endDate=20261231&searchGubun=search",
-      "attachments": [],
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798502985251.png"
+      ],
       "related_committees": [
         "국회운영위원회",
         "보건복지위원회",
