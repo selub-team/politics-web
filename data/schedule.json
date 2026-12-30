@@ -1,35 +1,6 @@
 {
-  "updated_at": "2026-12-30T13:54:34+09:00",
-  "failed_sources": [
-    {
-      "type": "본회의",
-      "last_success": "2026-12-30T13:35:34+09:00"
-    },
-    {
-      "type": "위원회",
-      "last_success": "2026-12-30T13:35:34+09:00"
-    },
-    {
-      "type": "국회의장",
-      "last_success": "2026-12-30T13:35:34+09:00"
-    },
-    {
-      "type": "국회부의장",
-      "last_success": "2026-12-30T13:35:34+09:00"
-    },
-    {
-      "type": "정당 주요일정",
-      "last_success": "2026-12-30T13:35:34+09:00"
-    },
-    {
-      "type": "기자회견",
-      "last_success": "2026-12-30T13:35:34+09:00"
-    },
-    {
-      "type": "세미나",
-      "last_success": "2026-12-30T13:35:34+09:00"
-    }
-  ],
+  "updated_at": "2026-12-30T14:09:46+09:00",
+  "failed_sources": [],
   "holidays": [
     {
       "date": "2026-01-01",
@@ -10651,6 +10622,37 @@
       "origin": "자동"
     },
     {
+      "id": "5a10e29daf701a19",
+      "date": "2027-01-06",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "위원회",
+      "subtype": "",
+      "title": "전체회의",
+      "committee": "특별위원회",
+      "special_committee": "지방주도성장을 위한 초광역권전략산업특구 특별위원회",
+      "agenda": [
+        "업무보고",
+        "가. 총괄부처(국무조정실, 산업통상부)",
+        "나. 재정경제부",
+        "다. 기획예산처",
+        "라. 공정거래위원회",
+        "마. 금융위원회"
+      ],
+      "location": "",
+      "host": "",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-30T14:09:46+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "3c0c540821d788b1",
       "date": "2027-01-06",
       "start_time": "14:00",
@@ -10677,6 +10679,38 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-30T10:14:24+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "fc081e2f42444edc",
+      "date": "2027-01-07",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "위원회",
+      "subtype": "",
+      "title": "전체회의",
+      "committee": "특별위원회",
+      "special_committee": "지방주도성장을 위한 초광역권전략산업특구 특별위원회",
+      "agenda": [
+        "업무보고",
+        "가. 총괄부처(국무조정실, 산업통상부)",
+        "나. 농림축산식품부",
+        "다. 보건복지부",
+        "라. 기후에너지환경부",
+        "마. 고용노동부",
+        "바. 국토교통부"
+      ],
+      "location": "",
+      "host": "",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-30T14:09:46+09:00",
       "origin": "자동"
     },
     {
