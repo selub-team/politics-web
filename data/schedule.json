@@ -1,35 +1,6 @@
 {
-  "updated_at": "2026-12-30T09:44:45+09:00",
-  "failed_sources": [
-    {
-      "type": "본회의",
-      "last_success": "2026-12-30T09:21:03+09:00"
-    },
-    {
-      "type": "위원회",
-      "last_success": "2026-12-30T09:21:03+09:00"
-    },
-    {
-      "type": "국회의장",
-      "last_success": "2026-12-30T09:21:03+09:00"
-    },
-    {
-      "type": "국회부의장",
-      "last_success": "2026-12-30T09:21:03+09:00"
-    },
-    {
-      "type": "정당 주요일정",
-      "last_success": "2026-12-30T09:21:03+09:00"
-    },
-    {
-      "type": "기자회견",
-      "last_success": "2026-12-30T09:21:03+09:00"
-    },
-    {
-      "type": "세미나",
-      "last_success": "2026-12-30T09:21:03+09:00"
-    }
-  ],
+  "updated_at": "2026-12-30T10:14:24+09:00",
+  "failed_sources": [],
   "holidays": [
     {
       "date": "2026-01-01",
@@ -10180,6 +10151,34 @@
       "origin": "자동"
     },
     {
+      "id": "133f4f5ab16fe40f",
+      "date": "2026-12-30",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "디지털의료·건강지원기기, 왜 통계가 필요한가?",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2소회의실",
+      "host": "송기헌 의원실, 국회 K-헬스케어·웰다잉 포럼",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261230&endDate=20261230&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798590505396.jpg"
+      ],
+      "related_committees": [
+        "과학기술정보방송통신위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-30T10:14:24+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "691ee2cfc5cc54db",
       "date": "2026-12-30",
       "start_time": "10:00",
@@ -10322,12 +10321,12 @@
       "committee": "",
       "special_committee": "",
       "agenda": [],
-      "location": "의원회관 제5간담회의실(208호)",
+      "location": "기타 : 더불어민주당 정책위회의실 국회의원회관 306호",
       "host": "오세희·이훈기·이광재·이재정·권칠승·장철민·허성무·김준혁·강경숙 의원실",
       "attendees": [],
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261231&endDate=20261231&searchGubun=search",
       "attachments": [
-        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798501388452.png"
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798590630088.png"
       ],
       "related_committees": [
         "산업통상자원중소벤처기업위원회",
@@ -10352,9 +10351,15 @@
           "before": "10:30",
           "after": "13:30",
           "at": "2026-12-29T09:11:08+09:00"
+        },
+        {
+          "field": "location",
+          "before": "의원회관 제5간담회의실(208호)",
+          "after": "기타 : 더불어민주당 정책위회의실 국회의원회관 306호",
+          "at": "2026-12-30T10:14:24+09:00"
         }
       ],
-      "changed_at": "2026-12-29T09:11:08+09:00",
+      "changed_at": "2026-12-30T10:14:24+09:00",
       "added_at": "2026-12-27T18:09:44+09:00",
       "origin": "자동"
     },
@@ -10509,6 +10514,35 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-29T09:11:08+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "3c0c540821d788b1",
+      "date": "2027-01-06",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "재생에너지 이격거리 폐지",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2간담회의실(202호)",
+      "host": "박지혜 의원실, 숲과나눔, 풀씨행동연구소, 한국환경연구원",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270106&endDate=20270106&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798589609354.jpg"
+      ],
+      "related_committees": [
+        "기후에너지환경노동위원회",
+        "성평등가족위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-30T10:14:24+09:00",
       "origin": "자동"
     },
     {
