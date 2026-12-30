@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:53:07+09:00",
+  "updated_at": "2026-12-30T18:11:15+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -10619,6 +10619,37 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-29T09:11:08+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "42215d405f548750",
+      "date": "2027-01-05",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "제1회 대한민국 엽산인식주간 대회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제3간담회의실(203호)",
+      "host": "서영석·박용갑·서미화 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798619868825.jpg"
+      ],
+      "related_committees": [
+        "보건복지위원회",
+        "특별위원회",
+        "예산결산특별위원회",
+        "국회운영위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-30T18:11:15+09:00",
       "origin": "자동"
     },
     {
