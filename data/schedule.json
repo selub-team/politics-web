@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:35:37+09:00",
+  "updated_at": "2027-01-01T06:53:00+09:00",
   "failed_sources": [],
   "holidays": [
     {
@@ -8806,6 +8806,34 @@
       "origin": "자동"
     },
     {
+      "id": "0e06f1fe3a42a9d3",
+      "date": "2026-12-31",
+      "start_time": "09:44",
+      "end_time": "",
+      "time_text": "09:44",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "방미통위의 YTN 최다액출자자 변경승인 직권취소 결정 관련 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "김남국 의원(더불어민주당), 김현 의원(더불어민주당), 이연희 의원(더불어민주당), 김선민 의원(조국혁신당), 이훈기 의원(더불어민주당)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "과학기술정보방송통신위원회",
+        "예산결산특별위원회",
+        "성평등가족위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2027-01-01T06:53:00+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "55d821e1f05870c4",
       "date": "2026-12-31",
       "start_time": "10:00",
@@ -8829,6 +8857,58 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-31T10:58:49+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "efc0153433622d40",
+      "date": "2026-12-31",
+      "start_time": "10:31",
+      "end_time": "",
+      "time_text": "10:31",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "국민의힘 최보윤 의원(수석대변인) 브리핑",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "최보윤 의원(국민의힘)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "보건복지위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2027-01-01T06:53:00+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "fb39021e2fa5cbcc",
+      "date": "2026-12-31",
+      "start_time": "10:43",
+      "end_time": "",
+      "time_text": "10:43",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "대학 등록금 인상 대책 관련 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "김영배 의원(더불어민주당) 외",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "행정안전위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2027-01-01T06:53:00+09:00",
       "origin": "자동"
     },
     {
@@ -8879,6 +8959,84 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-31T10:58:49+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "a794057aea3e71c9",
+      "date": "2026-12-31",
+      "start_time": "11:02",
+      "end_time": "",
+      "time_text": "11:02",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "이진숙 의원 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "이진숙 의원(국민의힘)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "과학기술정보방송통신위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2027-01-01T06:53:00+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "2f4c02a2606ce9d5",
+      "date": "2026-12-31",
+      "start_time": "11:08",
+      "end_time": "",
+      "time_text": "11:08",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "현안 관련 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "이진숙 의원(국민의힘) 외",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "과학기술정보방송통신위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2027-01-01T06:53:00+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "94fe59f8b2f7eafe",
+      "date": "2026-12-31",
+      "start_time": "11:30",
+      "end_time": "",
+      "time_text": "11:30",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "복합돔구장 공모 선정 결과 규탄 성명서 발표 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "권영진 의원(국민의힘)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "행정안전위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2027-01-01T06:53:00+09:00",
       "origin": "자동"
     },
     {
@@ -8936,6 +9094,37 @@
       "origin": "자동"
     },
     {
+      "id": "cbe5c496afe1df0f",
+      "date": "2026-12-31",
+      "start_time": "13:44",
+      "end_time": "",
+      "time_text": "13:44",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "더불어민주당 연금개혁특별위원회 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "남인순 국회부의장(더불어민주당), 오기형 의원(더불어민주당), 서영석 의원(더불어민주당), 김남희 의원(더불어민주당), 김윤 의원(더불어민주당), 안도걸 의원(더불어민주당)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "재정경제기획위원회",
+        "특별위원회",
+        "보건복지위원회",
+        "법제사법위원회",
+        "국회운영위원회",
+        "예산결산특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2027-01-01T06:53:00+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "42241d585bc262e8",
       "date": "2026-12-31",
       "start_time": "14:00",
@@ -8960,6 +9149,33 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-31T10:58:49+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "f7f963dbb406ce88",
+      "date": "2026-12-31",
+      "start_time": "14:20",
+      "end_time": "",
+      "time_text": "14:20",
+      "type": "기자회견",
+      "subtype": "",
+      "title": "사직야구장 재건축 및 롯데자이언츠 홈구장 관련 부산시, 전재수 시장 입장 촉구 기자회견",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "서지영 의원(국민의힘)",
+      "attendees": [],
+      "url": "",
+      "attachments": [],
+      "related_committees": [
+        "산업통상자원중소벤처기업위원회",
+        "예산결산특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2027-01-01T06:53:00+09:00",
       "origin": "자동"
     },
     {
