@@ -1,35 +1,6 @@
 {
-  "updated_at": "2026-12-31T10:14:51+09:00",
-  "failed_sources": [
-    {
-      "type": "본회의",
-      "last_success": "2026-12-31T09:58:21+09:00"
-    },
-    {
-      "type": "위원회",
-      "last_success": "2026-12-31T09:58:21+09:00"
-    },
-    {
-      "type": "국회의장",
-      "last_success": "2026-12-31T09:58:21+09:00"
-    },
-    {
-      "type": "국회부의장",
-      "last_success": "2026-12-31T09:58:21+09:00"
-    },
-    {
-      "type": "정당 주요일정",
-      "last_success": "2026-12-31T09:58:21+09:00"
-    },
-    {
-      "type": "기자회견",
-      "last_success": "2026-12-31T09:58:21+09:00"
-    },
-    {
-      "type": "세미나",
-      "last_success": "2026-12-31T09:58:21+09:00"
-    }
-  ],
+  "updated_at": "2026-12-31T10:58:49+09:00",
+  "failed_sources": [],
   "holidays": [
     {
       "date": "2026-01-01",
@@ -9413,6 +9384,111 @@
       "origin": "자동"
     },
     {
+      "id": "8d2c9ced0e15297e",
+      "date": "2026-12-31",
+      "start_time": "07:00",
+      "end_time": "",
+      "time_text": "07:00",
+      "type": "정당 주요일정",
+      "subtype": "더불어민주당",
+      "title": "[유튜브 생중계] '민티07' 출연",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "",
+      "host": "더불어민주당",
+      "attendees": [
+        "당대표"
+      ],
+      "url": "https://theminjoo.kr/main/sub/news/schedule.php",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-31T10:58:49+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "91ea1fb3d7fbc2cc",
+      "date": "2026-12-31",
+      "start_time": "09:00",
+      "end_time": "",
+      "time_text": "09:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "현장 최고위원회의",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "청와대 사랑채 분수대 앞(서울 종로구 효자동139)",
+      "host": "국민의힘",
+      "attendees": [
+        "당대표",
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-31T10:58:49+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "ba0793a0df0a8d87",
+      "date": "2026-12-31",
+      "start_time": "09:30",
+      "end_time": "",
+      "time_text": "09:30",
+      "type": "정당 주요일정",
+      "subtype": "더불어민주당",
+      "title": "정책조정회의",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 본회의장 앞",
+      "host": "더불어민주당",
+      "attendees": [
+        "원내대표"
+      ],
+      "url": "https://theminjoo.kr/main/sub/news/schedule.php",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-31T10:58:49+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "55d821e1f05870c4",
+      "date": "2026-12-31",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "‘원칙없는 지방이전, 이대로 괜찮은가’ 긴급 간담회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 228호",
+      "host": "국민의힘",
+      "attendees": [
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-31T10:58:49+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "a88d2571dcbe6efd",
       "date": "2026-12-31",
       "start_time": "11:00",
@@ -9434,6 +9510,32 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-29T18:11:11+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "c8b25f6e7a4810b7",
+      "date": "2026-12-31",
+      "start_time": "11:00",
+      "end_time": "",
+      "time_text": "11:00",
+      "type": "정당 주요일정",
+      "subtype": "국민의힘",
+      "title": "이재명 정권 경찰·교육청 학생 교복집회 방해 및 불법사찰 관련 긴급 회의",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 원내대표실",
+      "host": "국민의힘",
+      "attendees": [
+        "원내대표"
+      ],
+      "url": "http://www.peoplepowerparty.kr/news/schedule_day",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-31T10:58:49+09:00",
       "origin": "자동"
     },
     {
@@ -9488,6 +9590,33 @@
       ],
       "changed_at": "2026-12-30T10:14:24+09:00",
       "added_at": "2026-12-27T18:09:44+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "42241d585bc262e8",
+      "date": "2026-12-31",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "정당 주요일정",
+      "subtype": "더불어민주당",
+      "title": "의원총회",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "국회 본관 246호",
+      "host": "더불어민주당",
+      "attendees": [
+        "당대표",
+        "원내대표"
+      ],
+      "url": "https://theminjoo.kr/main/sub/news/schedule.php",
+      "attachments": [],
+      "related_committees": [],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-31T10:58:49+09:00",
       "origin": "자동"
     },
     {
@@ -9644,6 +9773,37 @@
       "origin": "자동"
     },
     {
+      "id": "6e039d95bd8e7d60",
+      "date": "2027-01-05",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "공정한 가맹거래 질서 확립을 위한 가맹사업법 개정 방향과 과제",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제2간담회의실(202호)",
+      "host": "정진욱·민병덕·박민규·박희승·송재봉·이강일 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798676349468.jpg"
+      ],
+      "related_committees": [
+        "산업통상자원중소벤처기업위원회",
+        "특별위원회",
+        "정무위원회",
+        "예산결산특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-31T10:58:49+09:00",
+      "origin": "자동"
+    },
+    {
       "id": "42215d405f548750",
       "date": "2027-01-05",
       "start_time": "14:00",
@@ -9672,6 +9832,40 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-30T18:11:15+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "e8cf3e60ffe11036",
+      "date": "2027-01-05",
+      "start_time": "14:00",
+      "end_time": "",
+      "time_text": "14:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "토마토바이러스, 어떻게 막을 것인가",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제7간담회의실(210호)",
+      "host": "신장식·강민국·윤용근·이재관·황명선 의원실, 전국토마토바이러스대책위원회",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798677428893.jpg"
+      ],
+      "related_committees": [
+        "농림축산식품해양수산위원회",
+        "재정경제기획위원회",
+        "국회운영위원회",
+        "문화체육관광위원회",
+        "예산결산특별위원회",
+        "국방위원회",
+        "특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-31T10:58:49+09:00",
       "origin": "자동"
     },
     {
@@ -9764,6 +9958,64 @@
       "changes": [],
       "changed_at": "",
       "added_at": "2026-12-30T14:09:46+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "7bf647c06c797921",
+      "date": "2027-01-07",
+      "start_time": "10:00",
+      "end_time": "",
+      "time_text": "10:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "노후 공동주택의 지속가능한 관리와 장기수선충당금 제도혁신",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제9간담회의실(212호)",
+      "host": "김남근 의원실, 한국부동산원",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270107&endDate=20270107&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798678267943.jpg"
+      ],
+      "related_committees": [
+        "국토교통위원회",
+        "성평등가족위원회",
+        "예산결산특별위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-31T10:58:49+09:00",
+      "origin": "자동"
+    },
+    {
+      "id": "cbbcbf05db4a6fd1",
+      "date": "2027-01-07",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "time_text": "14:00~16:00",
+      "type": "세미나",
+      "subtype": "",
+      "title": "재외동포 디아스포라 통합 플랫폼 구축을 위한 정책세미나",
+      "committee": "",
+      "special_committee": "",
+      "agenda": [],
+      "location": "의원회관 제1소회의실",
+      "host": "송영길 의원실",
+      "attendees": [],
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270107&endDate=20270107&searchGubun=search",
+      "attachments": [
+        "https://ampos.nanet.go.kr:7443/repo-link/apos/COVER/2026/APOS_COVER1798678344221.jpg"
+      ],
+      "related_committees": [
+        "국방위원회"
+      ],
+      "status": "예정",
+      "changes": [],
+      "changed_at": "",
+      "added_at": "2026-12-31T10:58:49+09:00",
       "origin": "자동"
     },
     {
